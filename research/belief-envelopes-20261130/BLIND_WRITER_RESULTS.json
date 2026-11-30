@@ -1,0 +1,7507 @@
+{
+  "scope": "Synthetic exact int4 coordinate-column bank, mutable anchor and last-write ledger, adaptive ordered top2 with stable ties, same public writer events across all arms. New-only receipts vs exact old-value cache (known hot set only for stable bank) and old/new receipts; actual column and compact layout, equal demand/event sequence; old-cache preserves paid cached values across off-menu full scan; resident cap includes 32B aggregate accumulators beyond serialized snapshot; raw sweep fixed cache and optimistic one-page lower bound. Actual packed columns and checkpoint; modeled page transfers/touches, no physical H2D/latency. Source writer trusted and versioned; authentication and actual RMW price external.",
+  "intervalChecks": 422,
+  "enumerated": 11110,
+  "cases": [
+    {
+      "kind": "stable",
+      "layout": "columns",
+      "policy": "anchor",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 38,
+      "writerReceiptBytes": 1368,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 114,
+      "peakBytes": 168,
+      "checkpointBytes": 136,
+      "partialCertificates": 18,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 128
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 140
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 148
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 152
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 156
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 164
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 164
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 164
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 168
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 124
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 144
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 152
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 156
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "columns",
+      "policy": "eager",
+      "reads": 56,
+      "writes": 1,
+      "totalPages": 57,
+      "writerTouches": 38,
+      "writerReceiptBytes": 1368,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 442368,
+      "queryTerms": 197520,
+      "refreshes": 27,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 3,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 10,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "columns",
+      "policy": "oldCache",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 38,
+      "writerReceiptBytes": 1368,
+      "oldReads": 0,
+      "cacheHits": 114,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131104,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 168,
+      "checkpointBytes": 136,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 168
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 168
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "columns",
+      "policy": "oldReceipt",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 38,
+      "writerReceiptBytes": 1482,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "columns",
+      "policy": "rawSweep",
+      "reads": 161,
+      "writes": 0,
+      "totalPages": 161,
+      "writerTouches": 38,
+      "writerReceiptBytes": 1368,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": 143,
+      "buildTerms": 0,
+      "queryTerms": 3932160,
+      "refreshes": 0,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 0,
+      "checkpointBytes": 0,
+      "partialCertificates": 0,
+      "stale": 0,
+      "corrupt": 0,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "compact",
+      "policy": "anchor",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 19,
+      "writerReceiptBytes": 1368,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 114,
+      "peakBytes": 168,
+      "checkpointBytes": 136,
+      "partialCertificates": 18,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 128
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 140
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 148
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 152
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 156
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 164
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 164
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 164
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 168
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 124
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 144
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 152
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 156
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "compact",
+      "policy": "eager",
+      "reads": 56,
+      "writes": 1,
+      "totalPages": 57,
+      "writerTouches": 19,
+      "writerReceiptBytes": 1368,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 442368,
+      "queryTerms": 197520,
+      "refreshes": 27,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 3,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 10,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "compact",
+      "policy": "oldCache",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 19,
+      "writerReceiptBytes": 1368,
+      "oldReads": 0,
+      "cacheHits": 114,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131104,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 168,
+      "checkpointBytes": 136,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 168
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 168
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 168
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "compact",
+      "policy": "oldReceipt",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 19,
+      "writerReceiptBytes": 1482,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "layout": "compact",
+      "policy": "rawSweep",
+      "reads": 161,
+      "writes": 0,
+      "totalPages": 161,
+      "writerTouches": 19,
+      "writerReceiptBytes": 1368,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": 143,
+      "buildTerms": 0,
+      "queryTerms": 3932160,
+      "refreshes": 0,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 0,
+      "checkpointBytes": 0,
+      "partialCertificates": 0,
+      "stale": 0,
+      "corrupt": 0,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 2,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 3,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 5,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 6,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 7,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 8,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 11,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 12,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 13,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 14,
+          "q": 4,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 17,
+          "q": 1,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 18,
+          "q": 3,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 19,
+          "q": 2,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "columns",
+      "policy": "anchor",
+      "reads": 128,
+      "writes": 1,
+      "totalPages": 129,
+      "writerTouches": 148,
+      "writerReceiptBytes": 2736,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 1032192,
+      "queryTerms": 199024,
+      "refreshes": 63,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 228,
+      "peakBytes": 168,
+      "checkpointBytes": 132,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 108
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 108
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 108
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 4,
+          "bytes": 116
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 7,
+          "bytes": 112
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 4,
+          "bytes": 120
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 4,
+          "bytes": 116
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 8,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "columns",
+      "policy": "eager",
+      "reads": 166,
+      "writes": 1,
+      "totalPages": 167,
+      "writerTouches": 148,
+      "writerReceiptBytes": 2736,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 1343488,
+      "queryTerms": 197520,
+      "refreshes": 82,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 9,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "fallback",
+          "reads": 16,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "columns",
+      "policy": "oldCache",
+      "reads": 166,
+      "writes": 1,
+      "totalPages": 167,
+      "writerTouches": 148,
+      "writerReceiptBytes": 2736,
+      "oldReads": 148,
+      "cacheHits": 2,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 1008,
+      "checkpointBytes": 552,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 152
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 200
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 248
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 296
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 344
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 392
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 440
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 488
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 536
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 9,
+          "bytes": 584
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 632
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 680
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 728
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 776
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "fallback",
+          "reads": 16,
+          "bytes": 820
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 868
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 912
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 960
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 1008
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "columns",
+      "policy": "oldReceipt",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 148,
+      "writerReceiptBytes": 2964,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "columns",
+      "policy": "rawSweep",
+      "reads": 160,
+      "writes": 0,
+      "totalPages": 160,
+      "writerTouches": 148,
+      "writerReceiptBytes": 2736,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": 143,
+      "buildTerms": 0,
+      "queryTerms": 3932160,
+      "refreshes": 0,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 0,
+      "checkpointBytes": 0,
+      "partialCertificates": 0,
+      "stale": 0,
+      "corrupt": 0,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "compact",
+      "policy": "anchor",
+      "reads": 128,
+      "writes": 1,
+      "totalPages": 129,
+      "writerTouches": 124,
+      "writerReceiptBytes": 2736,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 1032192,
+      "queryTerms": 199024,
+      "refreshes": 63,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 228,
+      "peakBytes": 168,
+      "checkpointBytes": 132,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 108
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 108
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 108
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 4,
+          "bytes": 116
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 7,
+          "bytes": 112
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 4,
+          "bytes": 120
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 4,
+          "bytes": 116
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 6,
+          "bytes": 112
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 8,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "compact",
+      "policy": "eager",
+      "reads": 166,
+      "writes": 1,
+      "totalPages": 167,
+      "writerTouches": 124,
+      "writerReceiptBytes": 2736,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 1343488,
+      "queryTerms": 197520,
+      "refreshes": 82,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 9,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "fallback",
+          "reads": 16,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "compact",
+      "policy": "oldCache",
+      "reads": 141,
+      "writes": 1,
+      "totalPages": 142,
+      "writerTouches": 124,
+      "writerReceiptBytes": 2736,
+      "oldReads": 123,
+      "cacheHits": 2,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 1008,
+      "checkpointBytes": 552,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 152
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 200
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 248
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 296
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 344
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 392
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 440
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 488
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 5,
+          "bytes": 536
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 584
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 632
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 680
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 4,
+          "bytes": 728
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 776
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "fallback",
+          "reads": 15,
+          "bytes": 820
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 868
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 912
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 960
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 1008
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "compact",
+      "policy": "oldReceipt",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 124,
+      "writerReceiptBytes": 2964,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "layout": "compact",
+      "policy": "rawSweep",
+      "reads": 155,
+      "writes": 0,
+      "totalPages": 155,
+      "writerTouches": 124,
+      "writerReceiptBytes": 2736,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": 143,
+      "buildTerms": 0,
+      "queryTerms": 3932160,
+      "refreshes": 0,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 0,
+      "checkpointBytes": 0,
+      "partialCertificates": 0,
+      "stale": 0,
+      "corrupt": 0,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            0,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 1,
+          "q": 2,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 2,
+          "q": 1,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 5,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 6,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 7,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 8,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 9,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 10,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 11,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 12,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 13,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 14,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 16,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 17,
+          "q": 0,
+          "top": [
+            1,
+            2
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "columns",
+      "policy": "anchor",
+      "reads": 22,
+      "writes": 1,
+      "totalPages": 23,
+      "writerTouches": 142,
+      "writerReceiptBytes": 15192,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 163840,
+      "queryTerms": 197536,
+      "refreshes": 10,
+      "capacityRefreshes": 1,
+      "ledgerWrites": 1265,
+      "peakBytes": 4096,
+      "checkpointBytes": 876,
+      "partialCertificates": 17,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 152
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 200
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 248
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 296
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 344
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 392
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 764
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 812
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 860
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 908
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 956
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 1000
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 1048
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 2,
+          "bytes": 532
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 152
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 200
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 248
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 296
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "columns",
+      "policy": "eager",
+      "reads": 160,
+      "writes": 1,
+      "totalPages": 161,
+      "writerTouches": 142,
+      "writerReceiptBytes": 15192,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 1294336,
+      "queryTerms": 197520,
+      "refreshes": 79,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 9,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 16,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "columns",
+      "policy": "oldCache",
+      "reads": 160,
+      "writes": 1,
+      "totalPages": 161,
+      "writerTouches": 142,
+      "writerReceiptBytes": 15192,
+      "oldReads": 142,
+      "cacheHits": 7,
+      "cacheEvictions": 261,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 4096,
+      "checkpointBytes": 4064,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 152
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 200
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 248
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 296
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 344
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 392
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 4096
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 4096
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 9,
+          "bytes": 4096
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 4096
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 16,
+          "bytes": 4096
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "columns",
+      "policy": "oldReceipt",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 142,
+      "writerReceiptBytes": 16458,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "columns",
+      "policy": "rawSweep",
+      "reads": 160,
+      "writes": 0,
+      "totalPages": 160,
+      "writerTouches": 142,
+      "writerReceiptBytes": 15192,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": 143,
+      "buildTerms": 0,
+      "queryTerms": 3932160,
+      "refreshes": 0,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 0,
+      "checkpointBytes": 0,
+      "partialCertificates": 0,
+      "stale": 0,
+      "corrupt": 0,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "compact",
+      "policy": "anchor",
+      "reads": 22,
+      "writes": 1,
+      "totalPages": 23,
+      "writerTouches": 121,
+      "writerReceiptBytes": 15192,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 163840,
+      "queryTerms": 197536,
+      "refreshes": 10,
+      "capacityRefreshes": 1,
+      "ledgerWrites": 1265,
+      "peakBytes": 4096,
+      "checkpointBytes": 876,
+      "partialCertificates": 17,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 152
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 200
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 248
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 296
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 344
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 392
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 764
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 812
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 860
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 908
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 956
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 1000
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 1048
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "refined",
+          "reads": 2,
+          "bytes": 532
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 152
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 200
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 248
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 296
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "compact",
+      "policy": "eager",
+      "reads": 160,
+      "writes": 1,
+      "totalPages": 161,
+      "writerTouches": 121,
+      "writerReceiptBytes": 15192,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 1294336,
+      "queryTerms": 197520,
+      "refreshes": 79,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 2,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 9,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 16,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "compact",
+      "policy": "oldCache",
+      "reads": 138,
+      "writes": 1,
+      "totalPages": 139,
+      "writerTouches": 121,
+      "writerReceiptBytes": 15192,
+      "oldReads": 120,
+      "cacheHits": 7,
+      "cacheEvictions": 261,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 4096,
+      "checkpointBytes": 4064,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 152
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 200
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 248
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 296
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 344
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 392
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 4096
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 4096
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 4096
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 4096
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 4096
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 5,
+          "bytes": 4096
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 4096
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 4096
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 15,
+          "bytes": 4096
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 6,
+          "bytes": 4096
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 4096
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 7,
+          "bytes": 4096
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 8,
+          "bytes": 4096
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "compact",
+      "policy": "oldReceipt",
+      "reads": 18,
+      "writes": 1,
+      "totalPages": 19,
+      "writerTouches": 121,
+      "writerReceiptBytes": 16458,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": null,
+      "buildTerms": 131072,
+      "queryTerms": 197520,
+      "refreshes": 8,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 104,
+      "checkpointBytes": 72,
+      "partialCertificates": 0,
+      "stale": 1,
+      "corrupt": 1,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 1,
+          "bytes": 104
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "fallback",
+          "reads": 8,
+          "bytes": 104
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "retained",
+          "reads": 0,
+          "bytes": 104
+        }
+      ]
+    },
+    {
+      "kind": "bulk",
+      "layout": "compact",
+      "policy": "rawSweep",
+      "reads": 158,
+      "writes": 0,
+      "totalPages": 158,
+      "writerTouches": 121,
+      "writerReceiptBytes": 15192,
+      "oldReads": 0,
+      "cacheHits": 0,
+      "cacheEvictions": 0,
+      "idealSweepReads": 143,
+      "buildTerms": 0,
+      "queryTerms": 3932160,
+      "refreshes": 0,
+      "capacityRefreshes": 0,
+      "ledgerWrites": 0,
+      "peakBytes": 0,
+      "checkpointBytes": 0,
+      "partialCertificates": 0,
+      "stale": 0,
+      "corrupt": 0,
+      "logicalRawBytes": 32768,
+      "storedPages": 8,
+      "modeledScratchPages": 2,
+      "verifyTerms": 3932160,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 1,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 3,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 4,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 5,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 6,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 7,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 8,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 9,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 10,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 11,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 12,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 13,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 14,
+          "q": 0,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 15,
+          "q": 6,
+          "top": [
+            2,
+            0
+          ],
+          "method": "raw",
+          "reads": 7,
+          "bytes": 0
+        },
+        {
+          "t": 16,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 17,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 18,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        },
+        {
+          "t": 19,
+          "q": 5,
+          "top": [
+            2,
+            1
+          ],
+          "method": "raw",
+          "reads": 8,
+          "bytes": 0
+        }
+      ]
+    }
+  ]
+}

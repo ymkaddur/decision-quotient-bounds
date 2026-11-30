@@ -1,0 +1,958 @@
+{
+  "scope": "Finite public perfect-recall control with hidden Markov world, two equiprobable outcomes per action; robust per-path coordinate caps and latency, exact output per observation, adversary chooses public request. Weighted posterior mass and coordinate maxima per hidden state suffice for robust caps; robust expected and worst total first-resource optimized separately. Unpruned transcript reference shares only declared transition tables. Not finite-tag implementation or native measurements.",
+  "cases": 180,
+  "valid": 24,
+  "invalid": 156,
+  "profileNodes": 9761,
+  "fullNodes": 10592,
+  "merges": 168,
+  "transitions": 43320,
+  "strictReduction": 67,
+  "witness": {
+    "M": {
+      "n": 2,
+      "T": 3,
+      "E": 2,
+      "R": 3,
+      "cap": [
+        8,
+        7
+      ],
+      "dead": [
+        1,
+        2,
+        2
+      ],
+      "init": [
+        1,
+        2
+      ],
+      "out": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "trans": [
+        [
+          [
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    2,
+                    0
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    0
+                  ],
+                  "lat": 2,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    1,
+                    0
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    2,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    3,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    2,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    2,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    2,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": false
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": false
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    2,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    2,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              [
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 2,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    2,
+                    1
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    2,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    0
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    2,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    2,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    2,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    2,
+                    1
+                  ],
+                  "lat": 2,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    3,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": false
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    2,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    2,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    3,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    2,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    3,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": false
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    2,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": false
+                }
+              ],
+              [
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    2,
+                    0
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 1,
+                  "c": [
+                    2,
+                    0
+                  ],
+                  "lat": 2,
+                  "legal": true
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "y": 0,
+                  "o": 0,
+                  "c": [
+                    1,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 1,
+                  "o": 0,
+                  "c": [
+                    2,
+                    2
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ],
+              [
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    1,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                },
+                {
+                  "y": 0,
+                  "o": 1,
+                  "c": [
+                    2,
+                    1
+                  ],
+                  "lat": 1,
+                  "legal": true
+                }
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    "a": {
+      "expectedNumerator": 136,
+      "worst": 8,
+      "nodes": 170,
+      "transitions": 353,
+      "merges": 3,
+      "denominator": 24
+    },
+    "b": {
+      "expectedNumerator": 136,
+      "worst": 8,
+      "nodes": 191,
+      "transitions": 611,
+      "merges": 0,
+      "denominator": 24
+    }
+  },
+  "directionalCounterexample": {
+    "P": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "Q": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "coordinateMax": [
+      1,
+      1
+    ],
+    "sumMax": [
+      1,
+      2
+    ]
+  }
+}
