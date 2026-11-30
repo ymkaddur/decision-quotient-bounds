@@ -1,4 +1,22 @@
 {
+  "maximalReduction": {
+    "scope": "For pure robust transcript feasibility under monotone arbitrary corruption, every legal F extends to size k, so only maximal fault assignments are needed. Costs, output and legal readers independent of F. Full replay still includes all legal F. Not probabilistic.",
+    "witness": {
+      "minimalA": [
+        0
+      ],
+      "minimalB": [
+        1,
+        2
+      ],
+      "domains": 2,
+      "budget": 1,
+      "sameMaximal": [
+        1,
+        2
+      ]
+    }
+  },
   "separations": {
     "adaptive": {
       "model": {
@@ -115,17 +133,19 @@
       "emptyClause": true
     }
   },
-  "scope": "Finite common-success relation, fixed hidden world and persistent at-most-k overlapping fault domains, per-page arbitrary corruption and one immutable read per page. Exact static hypergraph of minimal incompatible sets with per-world fault assignments vs explicit transcript enumeration; exact causal antichain DP vs full fault-scenario DP, trusted raw fallback, independent replay. All costs synthetic; no learned model.",
+  "scope": "Finite common-success relation, fixed hidden world and persistent at-most-k overlapping fault domains, per-page arbitrary corruption and one immutable read per page. Exact static hypergraph of minimal incompatible sets with per-world fault assignments vs explicit transcript enumeration; exact causal antichain and maximal-fault DP vs full fault-scenario DP, trusted raw fallback, independent replay. All costs synthetic; no learned model.",
   "cases": 160,
   "staticTests": 3968,
   "adaptiveStrict": 0,
   "nodes": [
     9288,
-    9288
+    9288,
+    8460
   ],
   "maxSizes": [
     15,
-    20
+    20,
+    15
   ],
   "clauseCount": 114,
   "paths": 211,
