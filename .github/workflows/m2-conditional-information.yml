@@ -1,0 +1,62 @@
+name: M2 conditional information and common success
+on:
+  push:
+    paths:
+      - 'research/conditional-information-20261130/**'
+      - 'DecisionQuotient/ConditionalInformation.lean'
+      - '.github/workflows/m2-conditional-information.yml'
+  pull_request:
+    paths:
+      - 'research/conditional-information-20261130/**'
+      - 'DecisionQuotient/ConditionalInformation.lean'
+      - '.github/workflows/m2-conditional-information.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Recompute three portable oracles
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd research/conditional-information-20261130
+          for pair in 'common_fault_coverage COMMON_FAULT_RESULTS' 'success_rank SUCCESS_RANK_RESULTS' 'projective_guard PROJECTIVE_GUARD_RESULTS'; do
+            read -r script expected <<< "$pair"
+            node "$script.js" > "$RUNNER_TEMP/$script.json"
+            diff -u "$expected.json" "$RUNNER_TEMP/$script.json"
+            echo "$script matched"
+          done
+      - name: Install pinned Lean
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 --output lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst
+          echo '890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235  lean.tar.zst' | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Kernel check and axiom audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd research/conditional-information-20261130
+          cp ../../DecisionQuotient/ConditionalInformation.lean "$RUNNER_TEMP/ConditionalInformation.lean"
+          cd "$RUNNER_TEMP"
+          if grep -En '(^|[^a-zA-Z_])(sorry|admit|native_decide|axiom)([^a-zA-Z_]|$)' ConditionalInformation.lean; then exit 1; fi
+          while read -r n; do echo "#print axioms ConditionalInformation.$n" >> ConditionalInformation.lean; done < <(sed -nE 's/^theorem ([A-Za-z0-9_]+).*/\1/p' ConditionalInformation.lean)
+          lean -j 1 ConditionalInformation.lean | tee "$RUNNER_TEMP/m2.log"
+          python3 - <<'PY'
+          import os,re
+          s=open(os.environ["RUNNER_TEMP"]+"/m2.log").read()
+          r=re.findall(r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",s,re.M)
+          assert len(r)==8,r
+          for n,a in r:
+              assert set(x.strip() for x in a.split(",") if x.strip()) <= {"propext","Classical.choice","Quot.sound"},(n,a)
+          print("8 axiom audits passed")
+          PY
+

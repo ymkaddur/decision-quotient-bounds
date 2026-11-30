@@ -1,0 +1,193 @@
+{
+  "scope": "Exact rational rank of Boolean common-success lift, cheapest menu preserved by cost-ordered independent columns; full finite incidence known and fixed program costs independent of world/group. Random controls and complete k-subset extremal menus. Not log-rank communication protocol or native gain.",
+  "cases": 240,
+  "groups": 2561,
+  "removed": 695,
+  "strict": 192,
+  "extremal": [
+    {
+      "r": 3,
+      "k": 1,
+      "R": 3,
+      "bound": 3,
+      "kept": 3,
+      "groups": 3
+    },
+    {
+      "r": 3,
+      "k": 2,
+      "R": 3,
+      "bound": 6,
+      "kept": 3,
+      "groups": 6
+    },
+    {
+      "r": 4,
+      "k": 1,
+      "R": 4,
+      "bound": 4,
+      "kept": 4,
+      "groups": 4
+    },
+    {
+      "r": 4,
+      "k": 2,
+      "R": 6,
+      "bound": 10,
+      "kept": 6,
+      "groups": 10
+    },
+    {
+      "r": 4,
+      "k": 3,
+      "R": 4,
+      "bound": 14,
+      "kept": 4,
+      "groups": 14
+    },
+    {
+      "r": 5,
+      "k": 1,
+      "R": 5,
+      "bound": 5,
+      "kept": 5,
+      "groups": 5
+    },
+    {
+      "r": 5,
+      "k": 2,
+      "R": 10,
+      "bound": 15,
+      "kept": 10,
+      "groups": 15
+    },
+    {
+      "r": 5,
+      "k": 3,
+      "R": 10,
+      "bound": 25,
+      "kept": 10,
+      "groups": 25
+    },
+    {
+      "r": 5,
+      "k": 4,
+      "R": 5,
+      "bound": 30,
+      "kept": 5,
+      "groups": 30
+    },
+    {
+      "r": 6,
+      "k": 1,
+      "R": 6,
+      "bound": 6,
+      "kept": 6,
+      "groups": 6
+    },
+    {
+      "r": 6,
+      "k": 2,
+      "R": 15,
+      "bound": 21,
+      "kept": 15,
+      "groups": 21
+    },
+    {
+      "r": 6,
+      "k": 3,
+      "R": 20,
+      "bound": 41,
+      "kept": 20,
+      "groups": 41
+    },
+    {
+      "r": 6,
+      "k": 4,
+      "R": 15,
+      "bound": 56,
+      "kept": 15,
+      "groups": 56
+    },
+    {
+      "r": 6,
+      "k": 5,
+      "R": 6,
+      "bound": 62,
+      "kept": 6,
+      "groups": 62
+    },
+    {
+      "r": 7,
+      "k": 1,
+      "R": 7,
+      "bound": 7,
+      "kept": 7,
+      "groups": 7
+    },
+    {
+      "r": 7,
+      "k": 2,
+      "R": 21,
+      "bound": 28,
+      "kept": 21,
+      "groups": 28
+    },
+    {
+      "r": 7,
+      "k": 3,
+      "R": 35,
+      "bound": 63,
+      "kept": 35,
+      "groups": 63
+    },
+    {
+      "r": 7,
+      "k": 4,
+      "R": 35,
+      "bound": 98,
+      "kept": 35,
+      "groups": 98
+    },
+    {
+      "r": 7,
+      "k": 5,
+      "R": 21,
+      "bound": 119,
+      "kept": 21,
+      "groups": 119
+    },
+    {
+      "r": 7,
+      "k": 6,
+      "R": 7,
+      "bound": 126,
+      "kept": 7,
+      "groups": 126
+    }
+  ],
+  "worldDependentCostFalsifier": {
+    "success": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "cost": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "rank": 1,
+    "needed": 2
+  }
+}
