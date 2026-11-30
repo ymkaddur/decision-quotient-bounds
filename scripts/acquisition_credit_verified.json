@@ -1,0 +1,15 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_sha256": "38f9724914b7186067bb9e5917ea9b9728a85f1ed0daf31be658322636291330",
+  "object_sha256": "78ba7bc33e97e7cf9886bf8084c8375be7b07dbf320a55d8c9b9b9dbd9f48dde",
+  "axioms": {
+    "reserve_iff": "propext, Classical.choice, Quot.sound",
+    "self_solvent": "propext, Classical.choice, Quot.sound",
+    "common_choice": "propext, Classical.choice, Quot.sound",
+    "free_last_fork": "propext, Quot.sound",
+    "hidden_exit_gap": ""
+  },
+  "root": "b1b8e65a094ee88fc5b38d55e608e99a66982af174bb8c0a29478b46c153a796",
+  "root_object": "e2690ed1c342455884e57fa2fa882a1f43a1b0b8c514a1eb987256367d56203b"
+}
