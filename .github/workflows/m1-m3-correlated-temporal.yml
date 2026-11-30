@@ -1,0 +1,56 @@
+name: M1 M3 correlated temporal mirror
+on:
+  push:
+    paths:
+      - 'research/correlated-temporal-20261130/**'
+      - 'DecisionQuotient/CorrelatedTemporal.lean'
+      - '.github/workflows/m1-m3-correlated-temporal.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Reproduce scoped new oracles
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd research/correlated-temporal-20261130
+          for pair in 'private_profiles PRIVATE_PROFILES_RESULTS' 'temporal_compiler TEMPORAL_COMPILER_RESULTS' 'signed_automata SIGNED_AUTOMATA_RESULTS' 'distributed_receipts DISTRIBUTED_RECEIPTS_RESULTS'; do
+            read -r script expected <<< "$pair"
+            node "$script.js" > "$RUNNER_TEMP/$script.json"
+            diff -u "$expected.json" "$RUNNER_TEMP/$script.json"
+            echo "$script matched"
+          done
+      - name: Install pinned Lean
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 --output lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst
+          echo '890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235  lean.tar.zst' | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Kernel check and axiom audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd research/correlated-temporal-20261130
+          cp ../../DecisionQuotient/CorrelatedTemporal.lean "$RUNNER_TEMP/CorrelatedTemporal.lean"
+          cd "$RUNNER_TEMP"
+          if grep -En '(^|[^a-zA-Z_])(sorry|admit|native_decide|axiom)([^a-zA-Z_]|$)' CorrelatedTemporal.lean; then exit 1; fi
+          while read -r n; do echo "#print axioms CorrelatedTemporal.$n" >> CorrelatedTemporal.lean; done < <(sed -nE 's/^theorem ([A-Za-z0-9_]+).*/\1/p' CorrelatedTemporal.lean)
+          lean -j 1 CorrelatedTemporal.lean | tee "$RUNNER_TEMP/correlated.log"
+          python3 - <<'PY'
+          import os,re
+          s=open(os.environ["RUNNER_TEMP"]+"/correlated.log").read()
+          r=re.findall(r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",s,re.M)
+          assert len(r)==11,r
+          for n,a in r:
+              assert set(x.strip() for x in a.split(",") if x.strip()) <= {"propext","Classical.choice","Quot.sound"},(n,a)
+          print("11 axiom audits passed")
+          PY
