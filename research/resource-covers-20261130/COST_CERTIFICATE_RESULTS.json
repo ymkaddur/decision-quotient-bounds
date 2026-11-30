@@ -1,0 +1,65 @@
+{
+  "scope": "Uniform affine worst-path cost certificate for fixed finite controller product graph; exact cycle criterion, least nonnegative slack potential; rational rates. No synthesis of arbitrary stochastic average-cost games or physical measurements.",
+  "cases": 450,
+  "cyclesChecked": 1033,
+  "pathsChecked": 995,
+  "valid": 196,
+  "invalid": 254,
+  "minChecks": 196,
+  "alternating": {
+    "trueCert": {
+      "ok": true,
+      "potential": [
+        0,
+        1
+      ],
+      "constant": 1,
+      "rounds": 2,
+      "updates": 1,
+      "R": [
+        0,
+        1
+      ]
+    },
+    "falseCert": {
+      "ok": false,
+      "rounds": 1,
+      "updates": 1,
+      "R": [
+        0
+      ]
+    }
+  },
+  "posterior": {
+    "cost": [
+      [
+        0,
+        8
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "priors": [
+      [
+        9,
+        1
+      ],
+      [
+        1,
+        9
+      ]
+    ],
+    "weightedActionCosts": [
+      [
+        6,
+        72
+      ],
+      [
+        54,
+        8
+      ]
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "scope": "Exact paid initialization into a fixed closed-cover controller. Finite immutable worlds, fixed independent paid readers, prices independent of world, per-world continuation cost supplied from a fixed policy; expected and minimax initialization. Independent enumeration of complete cost vectors; no universal optimization of arbitrary stochastic games.",
+  "cases": 360,
+  "enumerated": 253112,
+  "expectedGaps": 45,
+  "worstGaps": 43,
+  "distinctPolicies": 66,
+  "unfeasible": 138,
+  "witness": {
+    "model": {
+      "n": 3,
+      "cells": [
+        3,
+        6
+      ],
+      "read": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "price": [
+        2,
+        1
+      ],
+      "mu": [
+        2,
+        1,
+        3
+      ],
+      "future": [
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "expected": {
+      "value": 6,
+      "plan": {
+        "read": 1,
+        "branches": {
+          "0": {
+            "tag": 0
+          },
+          "1": {
+            "tag": 1
+          }
+        }
+      },
+      "nodes": 8,
+      "cost": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "minimax": {
+      "value": 1,
+      "plan": {
+        "read": 1,
+        "branches": {
+          "0": {
+            "tag": 0
+          },
+          "1": {
+            "tag": 1
+          }
+        }
+      },
+      "nodes": 8,
+      "cost": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "voluntary": {
+    "model": {
+      "n": 2,
+      "cells": [
+        3,
+        2
+      ],
+      "read": [
+        [
+          0,
+          1
+        ]
+      ],
+      "price": [
+        1
+      ],
+      "mu": [
+        1,
+        1
+      ],
+      "future": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "optimal": {
+      "value": 1,
+      "plan": {
+        "read": 0,
+        "branches": {
+          "0": {
+            "tag": 0
+          },
+          "1": {
+            "tag": 1
+          }
+        }
+      },
+      "nodes": 3,
+      "cost": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "earliest": {
+      "value": 9,
+      "plan": {
+        "tag": 0
+      },
+      "nodes": 1,
+      "cost": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          9
+        ]
+      ]
+    }
+  }
+}
