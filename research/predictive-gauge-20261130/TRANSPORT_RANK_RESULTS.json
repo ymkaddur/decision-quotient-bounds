@@ -1,0 +1,115 @@
+{
+  "scope": "Minimum pre-write information over full finite-field domains (GF2 controls) with accessible producer Px, current exact Wx, joint writer receipt E(x,u), target T(x,u). Linear row-space minimum and exact nonlinear graph coloring on small producer domains. Unknown writer disturbance, no free old state; synthetic page complementarity.",
+  "cases": 450,
+  "feasible": 165,
+  "infeasible": 285,
+  "checkedSpaces": 1476,
+  "colorChecks": 313,
+  "producerVertices": 910,
+  "strict": 69,
+  "examples": {
+    "infeasible": {
+      "n": 4,
+      "k": 2,
+      "P": [
+        0,
+        4,
+        11,
+        15
+      ],
+      "W": [
+        0,
+        15
+      ],
+      "E": [
+        0,
+        3,
+        4,
+        7,
+        8,
+        11,
+        12,
+        15,
+        16,
+        19,
+        20,
+        23,
+        24,
+        27,
+        28,
+        31,
+        33,
+        34,
+        37,
+        38,
+        41,
+        42,
+        45,
+        46,
+        49,
+        50,
+        53,
+        54,
+        57,
+        58,
+        61,
+        62
+      ],
+      "T": [
+        0,
+        1,
+        12,
+        13,
+        50,
+        51,
+        62,
+        63
+      ],
+      "missing": 1
+    },
+    "feasible": {
+      "n": 3,
+      "k": 2,
+      "P": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "W": [
+        0,
+        2
+      ],
+      "E": [
+        0,
+        15,
+        19,
+        28
+      ],
+      "T": [
+        0,
+        1,
+        28,
+        29
+      ],
+      "delta": 1,
+      "min": 2,
+      "candidate": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "complement": [
+    1,
+    1,
+    1,
+    0
+  ]
+}
