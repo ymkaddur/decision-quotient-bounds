@@ -1,0 +1,47 @@
+{
+  "scope": "Rank-bounded minimal incompatible groups and exact economic Helly identity for Boolean success incidence and fixed world-independent prices. All subsets and cost thresholds on 200 random small matrices and sharp complement-identity family n2..8. No communication-complexity or learned-model claim.",
+  "cases": 200,
+  "thresholds": 813,
+  "conflicts": 2260,
+  "largeConflicts": 801,
+  "groupChecks": 8873,
+  "subsetChecks": 85298,
+  "strictRank": 111,
+  "sharp": [
+    {
+      "n": 2,
+      "r": 2,
+      "biggest": 2
+    },
+    {
+      "n": 3,
+      "r": 3,
+      "biggest": 3
+    },
+    {
+      "n": 4,
+      "r": 4,
+      "biggest": 4
+    },
+    {
+      "n": 5,
+      "r": 5,
+      "biggest": 5
+    },
+    {
+      "n": 6,
+      "r": 6,
+      "biggest": 6
+    },
+    {
+      "n": 7,
+      "r": 7,
+      "biggest": 7
+    },
+    {
+      "n": 8,
+      "r": 8,
+      "biggest": 8
+    }
+  ]
+}

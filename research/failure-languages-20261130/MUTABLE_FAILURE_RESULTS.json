@@ -1,0 +1,49 @@
+{
+  "scope": "Exact algebra of failure-mask summaries under deterministic remapping and typed transcript/mask-dependent version transitions with observed receipts. Exhaust all nonempty families of 3-bit masks and every Boolean output map; exact joint receipt transport vs explicit hidden IDs. No physical or probabilistic claim.",
+  "funcs": 256,
+  "join": 9,
+  "monotone": 20,
+  "tests": 65280,
+  "maximalChecks": 65280,
+  "joinSeparators": 247,
+  "monotoneSeparators": 236,
+  "familyPairs": 32385,
+  "unionCollisions": 23791,
+  "maximalCollisions": 8783,
+  "distinguished": 32385,
+  "randomVersionModels": 240,
+  "edits": 1379,
+  "peakFull": 15,
+  "peakQuotient": 13,
+  "witness": {
+    "A": [
+      1,
+      2
+    ],
+    "B": [
+      3
+    ],
+    "sameUnion": 3,
+    "andMaskOutputs": [
+      0,
+      1
+    ],
+    "maximalSame": false,
+    "arbitraryVersionFalsifier": {
+      "A": [
+        3
+      ],
+      "B": [
+        0,
+        3
+      ],
+      "sameMaximal": [
+        3
+      ],
+      "notFailureOutputs": [
+        0,
+        1
+      ]
+    }
+  }
+}

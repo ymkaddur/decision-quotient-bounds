@@ -2,3 +2,4 @@ import DecisionQuotient.SoftmaxKL
 import DecisionQuotient.PairwiseContrast
 import DecisionQuotient.CommonModeCancellation
 import DecisionQuotient.ConditionalInformation
+import DecisionQuotient.FailureLanguages
