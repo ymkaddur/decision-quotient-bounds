@@ -1,0 +1,89 @@
+{
+  "scope": "Exact directed robust loss for bounded nonnegative continuation menus satisfying common difference constraints l_i<=l_j+D_ji, D>=0; deterministic policies and private signal cells, common admissible continuation menu. Exhaustive all nonempty integer menus for two-dimensional controls; real-valued theorem written separately. No hardware claim.",
+  "tests": 280,
+  "enumerated": 21460,
+  "finiteBound": 93,
+  "strictReduction": 168,
+  "negative": 93,
+  "zero": 45,
+  "positive": 142,
+  "maximalChecks": 20571,
+  "randomCases": 400,
+  "randomMenus": 4800,
+  "witness": {
+    "F": [
+      [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    ],
+    "G": [
+      [
+        [
+          3,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        [
+          null,
+          1
+        ]
+      ]
+    ],
+    "U": [
+      2,
+      1
+    ],
+    "D": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "gap": 3,
+    "unbounded": 4,
+    "menu": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "finitePenalty": {
+    "bounded": 1,
+    "unrestricted": "infinity"
+  }
+}
