@@ -1,0 +1,6564 @@
+{
+  "scope": "Actual packed GF2 parity streams, three 4KiB pages in both layouts, one retained linear action and versioned checkpoint. Exact DP for the declared full-fiber forgetting model: adaptive nonlinear consumers, voluntary reads, adversarial writer bit and observed feedback. Deliberate forgetting at boundary may overapproximate physical histories; optimal within this abstract contract, not all controllers. Independent raw bit-level replay. External feedback is explicitly assumed; generated feedback charges actual parity-page scan; delta is strong writer interface. Synthetic pages/touches, no native IQ/FP/H2D/latency claim.",
+  "cases": 48,
+  "checks": 576,
+  "strict": 3,
+  "firstGap": 0,
+  "modeledWins": 3,
+  "compilers": [
+    {
+      "layout": "columns",
+      "mode": "none",
+      "policy": "coordinate",
+      "worstRead": 19,
+      "calls": 2327,
+      "expanded": 621,
+      "term": 342
+    },
+    {
+      "layout": "columns",
+      "mode": "none",
+      "policy": "functional",
+      "worstRead": 19,
+      "calls": 3919,
+      "expanded": 753,
+      "term": 400
+    },
+    {
+      "layout": "columns",
+      "mode": "none",
+      "policy": "first",
+      "worstRead": 19,
+      "calls": 3023,
+      "expanded": 696,
+      "term": 343
+    },
+    {
+      "layout": "columns",
+      "mode": "external",
+      "policy": "coordinate",
+      "worstRead": 16,
+      "calls": 4034,
+      "expanded": 741,
+      "term": 397
+    },
+    {
+      "layout": "columns",
+      "mode": "external",
+      "policy": "functional",
+      "worstRead": 14,
+      "calls": 7637,
+      "expanded": 1033,
+      "term": 480
+    },
+    {
+      "layout": "columns",
+      "mode": "external",
+      "policy": "first",
+      "worstRead": 14,
+      "calls": 6589,
+      "expanded": 1026,
+      "term": 473
+    },
+    {
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "coordinate",
+      "worstRead": 19,
+      "calls": 3795,
+      "expanded": 441,
+      "term": 297
+    },
+    {
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "functional",
+      "worstRead": 19,
+      "calls": 7373,
+      "expanded": 533,
+      "term": 325
+    },
+    {
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "first",
+      "worstRead": 19,
+      "calls": 6365,
+      "expanded": 506,
+      "term": 298
+    },
+    {
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "coordinate",
+      "worstRead": 14,
+      "calls": 3307,
+      "expanded": 621,
+      "term": 342
+    },
+    {
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "functional",
+      "worstRead": 14,
+      "calls": 7637,
+      "expanded": 1033,
+      "term": 480
+    },
+    {
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "first",
+      "worstRead": 14,
+      "calls": 6589,
+      "expanded": 1026,
+      "term": 473
+    },
+    {
+      "layout": "compact",
+      "mode": "none",
+      "policy": "coordinate",
+      "worstRead": 36,
+      "calls": 1229,
+      "expanded": 295,
+      "term": 195
+    },
+    {
+      "layout": "compact",
+      "mode": "none",
+      "policy": "functional",
+      "worstRead": 36,
+      "calls": 2097,
+      "expanded": 339,
+      "term": 207
+    },
+    {
+      "layout": "compact",
+      "mode": "none",
+      "policy": "first",
+      "worstRead": 36,
+      "calls": 2005,
+      "expanded": 339,
+      "term": 207
+    },
+    {
+      "layout": "compact",
+      "mode": "external",
+      "policy": "coordinate",
+      "worstRead": 36,
+      "calls": 2042,
+      "expanded": 335,
+      "term": 210
+    },
+    {
+      "layout": "compact",
+      "mode": "external",
+      "policy": "functional",
+      "worstRead": 27,
+      "calls": 4095,
+      "expanded": 499,
+      "term": 237
+    },
+    {
+      "layout": "compact",
+      "mode": "external",
+      "policy": "first",
+      "worstRead": 27,
+      "calls": 3883,
+      "expanded": 499,
+      "term": 237
+    },
+    {
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "coordinate",
+      "worstRead": 36,
+      "calls": 5547,
+      "expanded": 235,
+      "term": 190
+    },
+    {
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "functional",
+      "worstRead": 36,
+      "calls": 10539,
+      "expanded": 239,
+      "term": 192
+    },
+    {
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "first",
+      "worstRead": 36,
+      "calls": 10507,
+      "expanded": 239,
+      "term": 192
+    },
+    {
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "coordinate",
+      "worstRead": 36,
+      "calls": 2049,
+      "expanded": 335,
+      "term": 205
+    },
+    {
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "functional",
+      "worstRead": 27,
+      "calls": 4095,
+      "expanded": 499,
+      "term": 237
+    },
+    {
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "first",
+      "worstRead": 27,
+      "calls": 3883,
+      "expanded": 499,
+      "term": 237
+    }
+  ],
+  "arms": [
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "none",
+      "policy": "coordinate",
+      "queryPages": 16,
+      "producerPages": 0,
+      "totalPages": 20,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "none",
+      "policy": "coordinate",
+      "queryPages": 12,
+      "producerPages": 0,
+      "totalPages": 16,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "none",
+      "policy": "functional",
+      "queryPages": 15,
+      "producerPages": 0,
+      "totalPages": 19,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 6,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 6,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "none",
+      "policy": "functional",
+      "queryPages": 12,
+      "producerPages": 0,
+      "totalPages": 16,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "none",
+      "policy": "first",
+      "queryPages": 15,
+      "producerPages": 0,
+      "totalPages": 19,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 6,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 6,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "none",
+      "policy": "first",
+      "queryPages": 12,
+      "producerPages": 0,
+      "totalPages": 16,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "external",
+      "policy": "coordinate",
+      "queryPages": 12,
+      "producerPages": 0,
+      "totalPages": 16,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 16,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "external",
+      "policy": "coordinate",
+      "queryPages": 13,
+      "producerPages": 0,
+      "totalPages": 17,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 16,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "external",
+      "policy": "functional",
+      "queryPages": 8,
+      "producerPages": 0,
+      "totalPages": 12,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 3,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 3,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "external",
+      "policy": "functional",
+      "queryPages": 9,
+      "producerPages": 0,
+      "totalPages": 13,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 3,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "external",
+      "policy": "first",
+      "queryPages": 8,
+      "producerPages": 0,
+      "totalPages": 12,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 3,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 3,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "external",
+      "policy": "first",
+      "queryPages": 9,
+      "producerPages": 0,
+      "totalPages": 13,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 3,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "coordinate",
+      "queryPages": 7,
+      "producerPages": 7,
+      "totalPages": 18,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "coordinate",
+      "queryPages": 9,
+      "producerPages": 3,
+      "totalPages": 16,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "functional",
+      "queryPages": 7,
+      "producerPages": 7,
+      "totalPages": 18,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "functional",
+      "queryPages": 9,
+      "producerPages": 3,
+      "totalPages": 16,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "first",
+      "queryPages": 7,
+      "producerPages": 7,
+      "totalPages": 18,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "generated",
+      "policy": "first",
+      "queryPages": 9,
+      "producerPages": 3,
+      "totalPages": 16,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 19,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 2,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "coordinate",
+      "queryPages": 9,
+      "producerPages": 0,
+      "totalPages": 13,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "coordinate",
+      "queryPages": 9,
+      "producerPages": 0,
+      "totalPages": 13,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "functional",
+      "queryPages": 9,
+      "producerPages": 0,
+      "totalPages": 13,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "functional",
+      "queryPages": 9,
+      "producerPages": 0,
+      "totalPages": 13,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "first",
+      "queryPages": 9,
+      "producerPages": 0,
+      "totalPages": 13,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 2,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "columns",
+      "mode": "delta",
+      "policy": "first",
+      "queryPages": 9,
+      "producerPages": 0,
+      "totalPages": 13,
+      "writerTouches": 11,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 14,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 2,
+          "possible": 2,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 1,
+          "possible": 2,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "none",
+      "policy": "coordinate",
+      "queryPages": 36,
+      "producerPages": 0,
+      "totalPages": 40,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "none",
+      "policy": "coordinate",
+      "queryPages": 18,
+      "producerPages": 0,
+      "totalPages": 22,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "none",
+      "policy": "functional",
+      "queryPages": 30,
+      "producerPages": 0,
+      "totalPages": 34,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "none",
+      "policy": "functional",
+      "queryPages": 18,
+      "producerPages": 0,
+      "totalPages": 22,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "none",
+      "policy": "first",
+      "queryPages": 30,
+      "producerPages": 0,
+      "totalPages": 34,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "none",
+      "policy": "first",
+      "queryPages": 18,
+      "producerPages": 0,
+      "totalPages": 22,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 0,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "external",
+      "policy": "coordinate",
+      "queryPages": 33,
+      "producerPages": 0,
+      "totalPages": 37,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "external",
+      "policy": "coordinate",
+      "queryPages": 21,
+      "producerPages": 0,
+      "totalPages": 25,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 2,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "external",
+      "policy": "functional",
+      "queryPages": 24,
+      "producerPages": 0,
+      "totalPages": 28,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 27,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 3,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "external",
+      "policy": "functional",
+      "queryPages": 18,
+      "producerPages": 0,
+      "totalPages": 22,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 27,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "external",
+      "policy": "first",
+      "queryPages": 24,
+      "producerPages": 0,
+      "totalPages": 28,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 27,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 3,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 1,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 3,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "external",
+      "policy": "first",
+      "queryPages": 18,
+      "producerPages": 0,
+      "totalPages": 22,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 27,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "coordinate",
+      "queryPages": 6,
+      "producerPages": 30,
+      "totalPages": 40,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "coordinate",
+      "queryPages": 6,
+      "producerPages": 15,
+      "totalPages": 25,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "functional",
+      "queryPages": 3,
+      "producerPages": 30,
+      "totalPages": 37,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "functional",
+      "queryPages": 6,
+      "producerPages": 15,
+      "totalPages": 25,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "first",
+      "queryPages": 3,
+      "producerPages": 30,
+      "totalPages": 37,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "generated",
+      "policy": "first",
+      "queryPages": 6,
+      "producerPages": 15,
+      "totalPages": 25,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 2,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "coordinate",
+      "queryPages": 36,
+      "producerPages": 0,
+      "totalPages": 40,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "coordinate",
+      "queryPages": 18,
+      "producerPages": 0,
+      "totalPages": 22,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 36,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "functional",
+      "queryPages": 24,
+      "producerPages": 0,
+      "totalPages": 28,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 27,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 3,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "functional",
+      "queryPages": 18,
+      "producerPages": 0,
+      "totalPages": 22,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 27,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 0,
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "first",
+      "queryPages": 24,
+      "producerPages": 0,
+      "totalPages": 28,
+      "writerTouches": 12,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 27,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 1,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 1,
+          "retained": 3,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 0,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 1,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 0,
+          "retained": 6,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 3,
+          "out": 1,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 11
+        }
+      ]
+    },
+    {
+      "bank": 1,
+      "layout": "compact",
+      "mode": "delta",
+      "policy": "first",
+      "queryPages": 18,
+      "producerPages": 0,
+      "totalPages": 22,
+      "writerTouches": 15,
+      "cpWrites": 2,
+      "cpReads": 2,
+      "receiptBytes": 120,
+      "staleRejected": 2,
+      "corruptRejected": 2,
+      "voluntary": 0,
+      "checks": 12,
+      "robustReadBound": 27,
+      "residentPayloadB": 24,
+      "checkpointB": 24,
+      "rawLogicalB": 12288,
+      "scratchPageBuffers": 1,
+      "trace": [
+        {
+          "t": 0,
+          "q": 0,
+          "out": 0,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 0
+        },
+        {
+          "t": 1,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 1
+        },
+        {
+          "t": 2,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 2
+        },
+        {
+          "t": 3,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 3
+        },
+        {
+          "t": 4,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 4
+        },
+        {
+          "t": 5,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 5
+        },
+        {
+          "t": 6,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 6
+        },
+        {
+          "t": 7,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 7
+        },
+        {
+          "t": 8,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 8
+        },
+        {
+          "t": 9,
+          "q": 1,
+          "out": 0,
+          "retained": 4,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 9
+        },
+        {
+          "t": 10,
+          "q": 2,
+          "out": 1,
+          "retained": 4,
+          "readPages": 3,
+          "possible": 1,
+          "epoch": 10
+        },
+        {
+          "t": 11,
+          "q": 1,
+          "out": 0,
+          "retained": 0,
+          "readPages": 0,
+          "possible": 4,
+          "epoch": 11
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "scope": "Finite-horizon joint robust/expected gauge bisimulation on augmented hidden states with version-validity guards, resource consumption, expiry, terminal obligations, adaptive nonlinear Boolean requests; some fallback guards disable exact fallback. Exact joint observation/output/successor block probabilities and normalized worst/weighted mean costs; approximate grouping only drops cost equality and uses upper envelopes. Full path reference and direct replay, no real measurements.",
+  "cases": 120,
+  "feasible": 89,
+  "exactGaugeReduced": 53,
+  "counts": {
+    "full": 8640,
+    "plain": 8510,
+    "gauge": 7186,
+    "approx": 4081
+  },
+  "work": {
+    "full": {
+      "expanded": 978,
+      "calls": 2567,
+      "peak": 24,
+      "hits": 0
+    },
+    "fullE": {
+      "expanded": 978,
+      "calls": 2567,
+      "peak": 24,
+      "hits": 0
+    },
+    "plain": {
+      "expanded": 978,
+      "calls": 2567,
+      "peak": 9,
+      "hits": 0
+    },
+    "gauge": {
+      "expanded": 978,
+      "calls": 2567,
+      "peak": 9,
+      "hits": 0
+    },
+    "gaugeE": {
+      "expanded": 972,
+      "calls": 2544,
+      "peak": 9,
+      "hits": 6
+    },
+    "approx": {
+      "expanded": 978,
+      "calls": 2567,
+      "peak": 8,
+      "hits": 0
+    },
+    "approxE": {
+      "expanded": 964,
+      "calls": 2521,
+      "peak": 8,
+      "hits": 14
+    }
+  },
+  "approxRegretW": 9,
+  "approxRegretE": 11,
+  "maxRegretW": 3,
+  "maxRegretE": 2.2222222222222223,
+  "maxBoundW": 31,
+  "largeWitness": {
+    "case": 3,
+    "counts": {
+      "plain": [
+        24,
+        24,
+        23,
+        1
+      ],
+      "gauge": [
+        12,
+        12,
+        12,
+        1
+      ],
+      "approx": [
+        12,
+        12,
+        9,
+        1
+      ]
+    },
+    "values": [
+      38,
+      2483,
+      39,
+      2555
+    ],
+    "bounds": [
+      4,
+      3.5
+    ],
+    "den": 72
+  },
+  "examples": {
+    "meanNotMax": {
+      "a": [
+        0,
+        2
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "mean": 1,
+      "worst": [
+        2,
+        1
+      ]
+    },
+    "maxNotMean": {
+      "a": [
+        0,
+        2
+      ],
+      "b": [
+        2,
+        2
+      ],
+      "max": 2,
+      "mean": [
+        1,
+        2
+      ]
+    },
+    "guard": {
+      "valid": "same scalar cost, expired vs live certificate differ in legal actions"
+    },
+    "gauge": {
+      "prefix": 3,
+      "refund": 2,
+      "terminalCorrectionRequired": true
+    }
+  }
+}
