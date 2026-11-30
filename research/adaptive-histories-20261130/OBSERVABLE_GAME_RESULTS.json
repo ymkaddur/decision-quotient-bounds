@@ -1,0 +1,752 @@
+{
+  "scope": "Finite two-page two-stage public adversarial request game, deterministic controller, initial distribution, exact outputs, private paid reads and at most one resident page; adversary sees declared public results (optionally price), not private memory. Robust expected optimum; informed evaluation of same compiled policy only. Publishing price changes both agents' information; no monotonicity of reoptimized value asserted. No physical measurements.",
+  "cases": 100,
+  "oracleCandidates": 631278,
+  "replayChecks": 3114,
+  "strictInfo": 15,
+  "publicCostImproves": 4,
+  "publicCostWorsens": 0,
+  "publicCostFeasibilityGaps": 3,
+  "witness": {
+    "M": {
+      "W": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "F": [
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "price": [
+        [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "N": 4,
+      "T": 2,
+      "E": 2,
+      "mass": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "lat": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "deadline": [
+        2,
+        2
+      ],
+      "K": 1,
+      "cap": 1,
+      "init": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "publicCost": false
+    },
+    "observable": 37,
+    "informed": {
+      "costs": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "weighted": 40,
+      "worst": 5
+    },
+    "mean": 4.625
+  },
+  "publicWitness": {
+    "M": {
+      "W": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "F": [
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "price": [
+        [
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            null,
+            2
+          ]
+        ]
+      ],
+      "N": 4,
+      "T": 2,
+      "E": 2,
+      "mass": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "lat": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            1
+          ]
+        ]
+      ],
+      "deadline": [
+        2,
+        2
+      ],
+      "K": 1,
+      "cap": 0,
+      "init": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "publicCost": false
+    },
+    "privateValue": null,
+    "publicValue": 64
+  },
+  "lossWitness": {
+    "observable": 0.5,
+    "informed": 1
+  },
+  "cacheCases": [
+    {
+      "n": 2,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 5,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 3,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 6.333333333333333,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 3,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 3.6666666666666665,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 4,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 7,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 5,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 4,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 3,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 5,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 7.4,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 5,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 5.8,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 5,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 4.2,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 5,
+      "k": 4,
+      "offline": 1,
+      "onlineExpected": 2.6,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 7.666666666666667,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 6.333333333333333,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 5,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 6,
+      "k": 4,
+      "offline": 1,
+      "onlineExpected": 3.6666666666666665,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 6,
+      "k": 5,
+      "offline": 1,
+      "onlineExpected": 2.3333333333333335,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 7,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 7.857142857142857,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 7,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 6.714285714285714,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 7,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 5.571428571428571,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 7,
+      "k": 4,
+      "offline": 1,
+      "onlineExpected": 4.428571428571429,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 7,
+      "k": 5,
+      "offline": 1,
+      "onlineExpected": 3.2857142857142856,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 7,
+      "k": 6,
+      "offline": 1,
+      "onlineExpected": 2.142857142857143,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 8,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 8,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 8,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 7,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 8,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 6,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "offline": 1,
+      "onlineExpected": 5,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 8,
+      "k": 5,
+      "offline": 1,
+      "onlineExpected": 4,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 8,
+      "k": 6,
+      "offline": 1,
+      "onlineExpected": 3,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 8,
+      "k": 7,
+      "offline": 1,
+      "onlineExpected": 2,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 9,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 8.11111111111111,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 9,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 7.222222222222222,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 9,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 6.333333333333333,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "offline": 1,
+      "onlineExpected": 5.444444444444445,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 9,
+      "k": 5,
+      "offline": 1,
+      "onlineExpected": 4.555555555555555,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 9,
+      "k": 6,
+      "offline": 1,
+      "onlineExpected": 3.6666666666666665,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 9,
+      "k": 7,
+      "offline": 1,
+      "onlineExpected": 2.7777777777777777,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 9,
+      "k": 8,
+      "offline": 1,
+      "onlineExpected": 1.8888888888888888,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 8.2,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 7.4,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 6.6,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 4,
+      "offline": 1,
+      "onlineExpected": 5.8,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 5,
+      "offline": 1,
+      "onlineExpected": 5,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 6,
+      "offline": 1,
+      "onlineExpected": 4.2,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 7,
+      "offline": 1,
+      "onlineExpected": 3.4,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 8,
+      "offline": 1,
+      "onlineExpected": 2.6,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 10,
+      "k": 9,
+      "offline": 1,
+      "onlineExpected": 1.8,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 8.272727272727273,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 7.545454545454546,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 6.818181818181818,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 4,
+      "offline": 1,
+      "onlineExpected": 6.090909090909091,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 5,
+      "offline": 1,
+      "onlineExpected": 5.363636363636363,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 6,
+      "offline": 1,
+      "onlineExpected": 4.636363636363637,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 7,
+      "offline": 1,
+      "onlineExpected": 3.909090909090909,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 8,
+      "offline": 1,
+      "onlineExpected": 3.1818181818181817,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 9,
+      "offline": 1,
+      "onlineExpected": 2.4545454545454546,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 11,
+      "k": 10,
+      "offline": 1,
+      "onlineExpected": 1.7272727272727273,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 1,
+      "offline": 1,
+      "onlineExpected": 8.333333333333334,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 2,
+      "offline": 1,
+      "onlineExpected": 7.666666666666667,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 3,
+      "offline": 1,
+      "onlineExpected": 7,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 4,
+      "offline": 1,
+      "onlineExpected": 6.333333333333333,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 5,
+      "offline": 1,
+      "onlineExpected": 5.666666666666667,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 6,
+      "offline": 1,
+      "onlineExpected": 5,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 7,
+      "offline": 1,
+      "onlineExpected": 4.333333333333333,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 8,
+      "offline": 1,
+      "onlineExpected": 3.6666666666666665,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 9,
+      "offline": 1,
+      "onlineExpected": 3,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 10,
+      "offline": 1,
+      "onlineExpected": 2.3333333333333335,
+      "onlineAdversarial": 9
+    },
+    {
+      "n": 12,
+      "k": 11,
+      "offline": 1,
+      "onlineExpected": 1.6666666666666667,
+      "onlineAdversarial": 9
+    }
+  ]
+}
