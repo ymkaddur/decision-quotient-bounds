@@ -1,0 +1,208 @@
+{
+  "scope": "Exact closed-cover synthesis for finite deterministic world transducers, total public actions and paid observations, protected outputs, unlimited cyclic continuation, finite mutable labels. All worlds initially encodable; no public history or physical costs. Overlap allows different labels for same hidden state via different histories. Independent machine enumeration for K<=2.",
+  "cases": 1200,
+  "strict": 19,
+  "checks": 132826,
+  "oracleCases": 64,
+  "machineTests": 1995402,
+  "replayChecks": 144210,
+  "witness": {
+    "M": {
+      "n": 3,
+      "e": 2,
+      "obs": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "out": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "next": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    "cover": {
+      "K": 2,
+      "cells": [
+        {
+          "S": 3,
+          "R": [
+            {
+              "a": 0,
+              "o": 0,
+              "f": 1,
+              "image": 2,
+              "to": 0
+            },
+            {
+              "a": 0,
+              "o": 1,
+              "f": 0,
+              "image": 4,
+              "to": 1
+            },
+            {
+              "a": 1,
+              "o": 0,
+              "f": 0,
+              "image": 6,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "S": 6,
+          "R": [
+            {
+              "a": 0,
+              "o": 1,
+              "f": 0,
+              "image": 4,
+              "to": 1
+            },
+            {
+              "a": 0,
+              "o": 0,
+              "f": 0,
+              "image": 2,
+              "to": 0
+            },
+            {
+              "a": 1,
+              "o": 0,
+              "f": 0,
+              "image": 3,
+              "to": 0
+            }
+          ]
+        }
+      ],
+      "checks": 14,
+      "safe": 5
+    },
+    "partition": {
+      "K": 3,
+      "cells": [
+        {
+          "S": 1,
+          "R": [
+            {
+              "a": 0,
+              "o": 0,
+              "f": 1,
+              "image": 2,
+              "to": 1
+            },
+            {
+              "a": 1,
+              "o": 0,
+              "f": 0,
+              "image": 4,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "S": 2,
+          "R": [
+            {
+              "a": 0,
+              "o": 1,
+              "f": 0,
+              "image": 4,
+              "to": 2
+            },
+            {
+              "a": 1,
+              "o": 0,
+              "f": 0,
+              "image": 2,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "S": 4,
+          "R": [
+            {
+              "a": 0,
+              "o": 0,
+              "f": 0,
+              "image": 2,
+              "to": 1
+            },
+            {
+              "a": 1,
+              "o": 0,
+              "f": 0,
+              "image": 1,
+              "to": 0
+            }
+          ]
+        }
+      ],
+      "checks": 11,
+      "safe": 5
+    },
+    "replay": {
+      "checks": 90,
+      "overlapVisited": true,
+      "initial": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "nontransitive": {
+    "n": 3,
+    "e": 1,
+    "obs": [
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "out": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "next": [
+      [
+        0,
+        1,
+        2
+      ]
+    ]
+  }
+}

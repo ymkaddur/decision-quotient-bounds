@@ -1,0 +1,3148 @@
+{
+  "scope": "Synthetic exact int4 row data, fixed affine integer query line t=-32..32, exact top4 ordering and local dyadic normalized mark, adaptive requests, writer-paid changes, conservative omitted upper envelope and serialized versioned checkpoint. Same raw projection compiler can implement certificate and ties. Page reads/writes modeled, no real H2D/NVMe/latency; no native SiLU/softmax equivalence or global router contract.",
+  "deletionChecks": 52488,
+  "lowerChecks": 10206,
+  "cases": [
+    {
+      "kind": "uniform_stable",
+      "n": 2048,
+      "T": 24,
+      "B": 0,
+      "rawPayloadBytes": 65792,
+      "rawPages": 17,
+      "projectPages": 2,
+      "certRead": 36,
+      "certWrite": 1,
+      "certTotal": 37,
+      "rawRead": 387,
+      "rawIdealSweepLower": 387,
+      "projRead": 64,
+      "projWrite": 6,
+      "projTotal": 70,
+      "compiledRawSameCertificate": 37,
+      "writerTouches": 5,
+      "writerBytes": 320,
+      "hits": 22,
+      "escapes": 0,
+      "offCalls": 1,
+      "peakResident": 704,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 271732,
+      "buildDot": 131072,
+      "updateDot": 192,
+      "builds": 1,
+      "fullUnionBuilds": 1,
+      "evictedRows": 0,
+      "peakLogicalScratch": 13034,
+      "rawComparisonCount": 50624,
+      "projectedComparisonCount": 50624,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            1009,
+            1184,
+            896,
+            847
+          ],
+          "resident": 680
+        },
+        {
+          "step": 1,
+          "t": 1,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            1009,
+            847,
+            896
+          ],
+          "resident": 680
+        },
+        {
+          "step": 2,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 680
+        },
+        {
+          "step": 3,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 680
+        },
+        {
+          "step": 4,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 680
+        },
+        {
+          "step": 5,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 688
+        },
+        {
+          "step": 6,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 688
+        },
+        {
+          "step": 7,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 688
+        },
+        {
+          "step": 8,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 688
+        },
+        {
+          "step": 9,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 688
+        },
+        {
+          "step": 10,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 11,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 12,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 13,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 14,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 15,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 16,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 17,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 18,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 19,
+          "t": 2,
+          "version": 3,
+          "mode": "outside-line",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 696
+        },
+        {
+          "step": 20,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 704
+        },
+        {
+          "step": 21,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 704
+        },
+        {
+          "step": 22,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 704
+        },
+        {
+          "step": 23,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 704
+        }
+      ]
+    },
+    {
+      "kind": "uniform_stable",
+      "n": 2048,
+      "T": 24,
+      "B": 4,
+      "rawPayloadBytes": 65792,
+      "rawPages": 17,
+      "projectPages": 2,
+      "certRead": 36,
+      "certWrite": 1,
+      "certTotal": 37,
+      "rawRead": 387,
+      "rawIdealSweepLower": 387,
+      "projRead": 64,
+      "projWrite": 6,
+      "projTotal": 70,
+      "compiledRawSameCertificate": 37,
+      "writerTouches": 5,
+      "writerBytes": 320,
+      "hits": 22,
+      "escapes": 0,
+      "offCalls": 1,
+      "peakResident": 832,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 281309,
+      "buildDot": 131072,
+      "updateDot": 192,
+      "builds": 1,
+      "fullUnionBuilds": 1,
+      "evictedRows": 0,
+      "peakLogicalScratch": 13226,
+      "rawComparisonCount": 50624,
+      "projectedComparisonCount": 50624,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            1009,
+            1184,
+            896,
+            847
+          ],
+          "resident": 808
+        },
+        {
+          "step": 1,
+          "t": 1,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            1009,
+            847,
+            896
+          ],
+          "resident": 808
+        },
+        {
+          "step": 2,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 808
+        },
+        {
+          "step": 3,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 808
+        },
+        {
+          "step": 4,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 808
+        },
+        {
+          "step": 5,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 816
+        },
+        {
+          "step": 6,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 816
+        },
+        {
+          "step": 7,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 816
+        },
+        {
+          "step": 8,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 816
+        },
+        {
+          "step": 9,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 816
+        },
+        {
+          "step": 10,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 11,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 12,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 13,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 14,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 15,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 16,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 17,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 18,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 19,
+          "t": 2,
+          "version": 3,
+          "mode": "outside-line",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 824
+        },
+        {
+          "step": 20,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 832
+        },
+        {
+          "step": 21,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 832
+        },
+        {
+          "step": 22,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 832
+        },
+        {
+          "step": 23,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 832
+        }
+      ]
+    },
+    {
+      "kind": "uniform_stable",
+      "n": 2048,
+      "T": 24,
+      "B": 12,
+      "rawPayloadBytes": 65792,
+      "rawPages": 17,
+      "projectPages": 2,
+      "certRead": 36,
+      "certWrite": 1,
+      "certTotal": 37,
+      "rawRead": 387,
+      "rawIdealSweepLower": 387,
+      "projRead": 64,
+      "projWrite": 6,
+      "projTotal": 70,
+      "compiledRawSameCertificate": 37,
+      "writerTouches": 5,
+      "writerBytes": 320,
+      "hits": 22,
+      "escapes": 0,
+      "offCalls": 1,
+      "peakResident": 1112,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 314720,
+      "buildDot": 131072,
+      "updateDot": 192,
+      "builds": 1,
+      "fullUnionBuilds": 1,
+      "evictedRows": 0,
+      "peakLogicalScratch": 13640,
+      "rawComparisonCount": 50624,
+      "projectedComparisonCount": 50624,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            1009,
+            1184,
+            896,
+            847
+          ],
+          "resident": 1088
+        },
+        {
+          "step": 1,
+          "t": 1,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            1009,
+            847,
+            896
+          ],
+          "resident": 1088
+        },
+        {
+          "step": 2,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1088
+        },
+        {
+          "step": 3,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1088
+        },
+        {
+          "step": 4,
+          "t": 2,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1088
+        },
+        {
+          "step": 5,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1096
+        },
+        {
+          "step": 6,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1096
+        },
+        {
+          "step": 7,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1096
+        },
+        {
+          "step": 8,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1096
+        },
+        {
+          "step": 9,
+          "t": 2,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1096
+        },
+        {
+          "step": 10,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 11,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 12,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 13,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 14,
+          "t": 2,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 15,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 16,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 17,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 18,
+          "t": 2,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 19,
+          "t": 2,
+          "version": 3,
+          "mode": "outside-line",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1104
+        },
+        {
+          "step": 20,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1112
+        },
+        {
+          "step": 21,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1112
+        },
+        {
+          "step": 22,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1112
+        },
+        {
+          "step": 23,
+          "t": 2,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            1184,
+            847,
+            1686,
+            1969
+          ],
+          "resident": 1112
+        }
+      ]
+    },
+    {
+      "kind": "many_exposed",
+      "n": 2048,
+      "T": 24,
+      "B": 0,
+      "rawPayloadBytes": 65792,
+      "rawPages": 17,
+      "projectPages": 2,
+      "certRead": 121,
+      "certWrite": 1,
+      "certTotal": 122,
+      "rawRead": 399,
+      "rawIdealSweepLower": 387,
+      "projRead": 82,
+      "projWrite": 25,
+      "projTotal": 107,
+      "compiledRawSameCertificate": 122,
+      "writerTouches": 30,
+      "writerBytes": 1840,
+      "hits": 17,
+      "escapes": 5,
+      "offCalls": 1,
+      "peakResident": 1600,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 1594608,
+      "buildDot": 785024,
+      "updateDot": 1024,
+      "builds": 6,
+      "fullUnionBuilds": 6,
+      "evictedRows": 0,
+      "peakLogicalScratch": 14184,
+      "rawComparisonCount": 51401,
+      "projectedComparisonCount": 51401,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            32,
+            97,
+            162,
+            227
+          ],
+          "resident": 1600
+        },
+        {
+          "step": 1,
+          "t": 1,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            32,
+            34,
+            99,
+            162
+          ],
+          "resident": 1600
+        },
+        {
+          "step": 2,
+          "t": 14,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            46,
+            111,
+            176,
+            241
+          ],
+          "resident": 1600
+        },
+        {
+          "step": 3,
+          "t": -26,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            6,
+            71,
+            136,
+            201
+          ],
+          "resident": 1592
+        },
+        {
+          "step": 4,
+          "t": 12,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            44,
+            109,
+            174,
+            239
+          ],
+          "resident": 1592
+        },
+        {
+          "step": 5,
+          "t": -2,
+          "version": 5,
+          "mode": "certified",
+          "top": [
+            30,
+            95,
+            160,
+            225
+          ],
+          "resident": 1592
+        },
+        {
+          "step": 6,
+          "t": -1,
+          "version": 6,
+          "mode": "certified",
+          "top": [
+            30,
+            32,
+            95,
+            162
+          ],
+          "resident": 1584
+        },
+        {
+          "step": 7,
+          "t": 12,
+          "version": 7,
+          "mode": "compile",
+          "top": [
+            44,
+            174,
+            239,
+            304
+          ],
+          "resident": 1368
+        },
+        {
+          "step": 8,
+          "t": -28,
+          "version": 8,
+          "mode": "certified",
+          "top": [
+            162,
+            109,
+            4,
+            69
+          ],
+          "resident": 1368
+        },
+        {
+          "step": 9,
+          "t": -25,
+          "version": 9,
+          "mode": "certified",
+          "top": [
+            162,
+            8,
+            71,
+            73
+          ],
+          "resident": 1360
+        },
+        {
+          "step": 10,
+          "t": -12,
+          "version": 10,
+          "mode": "compile",
+          "top": [
+            162,
+            20,
+            85,
+            150
+          ],
+          "resident": 1440
+        },
+        {
+          "step": 11,
+          "t": 1,
+          "version": 11,
+          "mode": "certified",
+          "top": [
+            162,
+            71,
+            150,
+            32
+          ],
+          "resident": 1440
+        },
+        {
+          "step": 12,
+          "t": 14,
+          "version": 12,
+          "mode": "certified",
+          "top": [
+            46,
+            111,
+            176,
+            306
+          ],
+          "resident": 1432
+        },
+        {
+          "step": 13,
+          "t": -26,
+          "version": 13,
+          "mode": "certified",
+          "top": [
+            150,
+            136,
+            201,
+            266
+          ],
+          "resident": 1432
+        },
+        {
+          "step": 14,
+          "t": 28,
+          "version": 14,
+          "mode": "certified",
+          "top": [
+            60,
+            125,
+            190,
+            255
+          ],
+          "resident": 1432
+        },
+        {
+          "step": 15,
+          "t": 14,
+          "version": 15,
+          "mode": "compile",
+          "top": [
+            46,
+            176,
+            306,
+            371
+          ],
+          "resident": 1448
+        },
+        {
+          "step": 16,
+          "t": 14,
+          "version": 16,
+          "mode": "compile",
+          "top": [
+            176,
+            306,
+            371,
+            436
+          ],
+          "resident": 1448
+        },
+        {
+          "step": 17,
+          "t": 26,
+          "version": 17,
+          "mode": "certified",
+          "top": [
+            58,
+            123,
+            188,
+            253
+          ],
+          "resident": 1448
+        },
+        {
+          "step": 18,
+          "t": -14,
+          "version": 18,
+          "mode": "certified",
+          "top": [
+            306,
+            150,
+            18,
+            83
+          ],
+          "resident": 1440
+        },
+        {
+          "step": 19,
+          "t": -13,
+          "version": 19,
+          "mode": "outside-line",
+          "top": [
+            306,
+            150,
+            1903,
+            85
+          ],
+          "resident": 1440
+        },
+        {
+          "step": 20,
+          "t": 0,
+          "version": 20,
+          "mode": "certified",
+          "top": [
+            150,
+            71,
+            32,
+            227
+          ],
+          "resident": 1440
+        },
+        {
+          "step": 21,
+          "t": -11,
+          "version": 21,
+          "mode": "certified",
+          "top": [
+            150,
+            306,
+            20,
+            22
+          ],
+          "resident": 1432
+        },
+        {
+          "step": 22,
+          "t": 2,
+          "version": 22,
+          "mode": "compile",
+          "top": [
+            34,
+            164,
+            229,
+            294
+          ],
+          "resident": 1376
+        },
+        {
+          "step": 23,
+          "t": 27,
+          "version": 23,
+          "mode": "certified",
+          "top": [
+            58,
+            60,
+            123,
+            125
+          ],
+          "resident": 1376
+        }
+      ]
+    },
+    {
+      "kind": "many_exposed",
+      "n": 2048,
+      "T": 24,
+      "B": 4,
+      "rawPayloadBytes": 65792,
+      "rawPages": 17,
+      "projectPages": 2,
+      "certRead": 36,
+      "certWrite": 1,
+      "certTotal": 37,
+      "rawRead": 399,
+      "rawIdealSweepLower": 387,
+      "projRead": 82,
+      "projWrite": 25,
+      "projTotal": 107,
+      "compiledRawSameCertificate": 37,
+      "writerTouches": 30,
+      "writerBytes": 1840,
+      "hits": 22,
+      "escapes": 0,
+      "offCalls": 1,
+      "peakResident": 2656,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 273897,
+      "buildDot": 131072,
+      "updateDot": 1024,
+      "builds": 1,
+      "fullUnionBuilds": 1,
+      "evictedRows": 0,
+      "peakLogicalScratch": 15536,
+      "rawComparisonCount": 51401,
+      "projectedComparisonCount": 51401,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            32,
+            97,
+            162,
+            227
+          ],
+          "resident": 2656
+        },
+        {
+          "step": 1,
+          "t": 1,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            32,
+            34,
+            99,
+            162
+          ],
+          "resident": 2656
+        },
+        {
+          "step": 2,
+          "t": 14,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            46,
+            111,
+            176,
+            241
+          ],
+          "resident": 2656
+        },
+        {
+          "step": 3,
+          "t": -26,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            6,
+            71,
+            136,
+            201
+          ],
+          "resident": 2648
+        },
+        {
+          "step": 4,
+          "t": 12,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            44,
+            109,
+            174,
+            239
+          ],
+          "resident": 2648
+        },
+        {
+          "step": 5,
+          "t": -2,
+          "version": 5,
+          "mode": "certified",
+          "top": [
+            30,
+            95,
+            160,
+            225
+          ],
+          "resident": 2648
+        },
+        {
+          "step": 6,
+          "t": -1,
+          "version": 6,
+          "mode": "certified",
+          "top": [
+            30,
+            32,
+            95,
+            162
+          ],
+          "resident": 2640
+        },
+        {
+          "step": 7,
+          "t": 12,
+          "version": 7,
+          "mode": "certified",
+          "top": [
+            44,
+            174,
+            239,
+            304
+          ],
+          "resident": 2640
+        },
+        {
+          "step": 8,
+          "t": -28,
+          "version": 8,
+          "mode": "certified",
+          "top": [
+            162,
+            109,
+            4,
+            69
+          ],
+          "resident": 2640
+        },
+        {
+          "step": 9,
+          "t": -25,
+          "version": 9,
+          "mode": "certified",
+          "top": [
+            162,
+            8,
+            71,
+            73
+          ],
+          "resident": 2632
+        },
+        {
+          "step": 10,
+          "t": -12,
+          "version": 10,
+          "mode": "certified",
+          "top": [
+            162,
+            20,
+            85,
+            150
+          ],
+          "resident": 2632
+        },
+        {
+          "step": 11,
+          "t": 1,
+          "version": 11,
+          "mode": "certified",
+          "top": [
+            162,
+            71,
+            150,
+            32
+          ],
+          "resident": 2632
+        },
+        {
+          "step": 12,
+          "t": 14,
+          "version": 12,
+          "mode": "certified",
+          "top": [
+            46,
+            111,
+            176,
+            306
+          ],
+          "resident": 2624
+        },
+        {
+          "step": 13,
+          "t": -26,
+          "version": 13,
+          "mode": "certified",
+          "top": [
+            150,
+            136,
+            201,
+            266
+          ],
+          "resident": 2624
+        },
+        {
+          "step": 14,
+          "t": 28,
+          "version": 14,
+          "mode": "certified",
+          "top": [
+            60,
+            125,
+            190,
+            255
+          ],
+          "resident": 2624
+        },
+        {
+          "step": 15,
+          "t": 14,
+          "version": 15,
+          "mode": "certified",
+          "top": [
+            46,
+            176,
+            306,
+            371
+          ],
+          "resident": 2616
+        },
+        {
+          "step": 16,
+          "t": 14,
+          "version": 16,
+          "mode": "certified",
+          "top": [
+            176,
+            306,
+            371,
+            436
+          ],
+          "resident": 2616
+        },
+        {
+          "step": 17,
+          "t": 26,
+          "version": 17,
+          "mode": "certified",
+          "top": [
+            58,
+            123,
+            188,
+            253
+          ],
+          "resident": 2616
+        },
+        {
+          "step": 18,
+          "t": -14,
+          "version": 18,
+          "mode": "certified",
+          "top": [
+            306,
+            150,
+            18,
+            83
+          ],
+          "resident": 2608
+        },
+        {
+          "step": 19,
+          "t": -13,
+          "version": 19,
+          "mode": "outside-line",
+          "top": [
+            306,
+            150,
+            1903,
+            85
+          ],
+          "resident": 2608
+        },
+        {
+          "step": 20,
+          "t": 0,
+          "version": 20,
+          "mode": "certified",
+          "top": [
+            150,
+            71,
+            32,
+            227
+          ],
+          "resident": 2608
+        },
+        {
+          "step": 21,
+          "t": -11,
+          "version": 21,
+          "mode": "certified",
+          "top": [
+            150,
+            306,
+            20,
+            22
+          ],
+          "resident": 2600
+        },
+        {
+          "step": 22,
+          "t": 2,
+          "version": 22,
+          "mode": "certified",
+          "top": [
+            34,
+            164,
+            229,
+            294
+          ],
+          "resident": 2600
+        },
+        {
+          "step": 23,
+          "t": 27,
+          "version": 23,
+          "mode": "certified",
+          "top": [
+            58,
+            60,
+            123,
+            125
+          ],
+          "resident": 2600
+        }
+      ]
+    },
+    {
+      "kind": "many_exposed",
+      "n": 2048,
+      "T": 24,
+      "B": 12,
+      "rawPayloadBytes": 65792,
+      "rawPages": 17,
+      "projectPages": 2,
+      "certRead": 393,
+      "certWrite": 1,
+      "certTotal": 394,
+      "rawRead": 399,
+      "rawIdealSweepLower": 387,
+      "projRead": 82,
+      "projWrite": 25,
+      "projTotal": 107,
+      "compiledRawSameCertificate": 394,
+      "writerTouches": 30,
+      "writerBytes": 1840,
+      "hits": 1,
+      "escapes": 21,
+      "offCalls": 1,
+      "peakResident": 672,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 6768590,
+      "buildDot": 2878912,
+      "updateDot": 1024,
+      "builds": 22,
+      "fullUnionBuilds": 0,
+      "evictedRows": 0,
+      "peakLogicalScratch": 14144,
+      "rawComparisonCount": 51401,
+      "projectedComparisonCount": 51401,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            32,
+            97,
+            162,
+            227
+          ],
+          "resident": 672
+        },
+        {
+          "step": 1,
+          "t": 1,
+          "version": 1,
+          "mode": "compile",
+          "top": [
+            32,
+            34,
+            99,
+            162
+          ],
+          "resident": 672
+        },
+        {
+          "step": 2,
+          "t": 14,
+          "version": 2,
+          "mode": "compile",
+          "top": [
+            46,
+            111,
+            176,
+            241
+          ],
+          "resident": 672
+        },
+        {
+          "step": 3,
+          "t": -26,
+          "version": 3,
+          "mode": "compile",
+          "top": [
+            6,
+            71,
+            136,
+            201
+          ],
+          "resident": 672
+        },
+        {
+          "step": 4,
+          "t": 12,
+          "version": 4,
+          "mode": "compile",
+          "top": [
+            44,
+            109,
+            174,
+            239
+          ],
+          "resident": 672
+        },
+        {
+          "step": 5,
+          "t": -2,
+          "version": 5,
+          "mode": "compile",
+          "top": [
+            30,
+            95,
+            160,
+            225
+          ],
+          "resident": 672
+        },
+        {
+          "step": 6,
+          "t": -1,
+          "version": 6,
+          "mode": "compile",
+          "top": [
+            30,
+            32,
+            95,
+            162
+          ],
+          "resident": 672
+        },
+        {
+          "step": 7,
+          "t": 12,
+          "version": 7,
+          "mode": "compile",
+          "top": [
+            44,
+            174,
+            239,
+            304
+          ],
+          "resident": 672
+        },
+        {
+          "step": 8,
+          "t": -28,
+          "version": 8,
+          "mode": "compile",
+          "top": [
+            162,
+            109,
+            4,
+            69
+          ],
+          "resident": 672
+        },
+        {
+          "step": 9,
+          "t": -25,
+          "version": 9,
+          "mode": "compile",
+          "top": [
+            162,
+            8,
+            71,
+            73
+          ],
+          "resident": 672
+        },
+        {
+          "step": 10,
+          "t": -12,
+          "version": 10,
+          "mode": "compile",
+          "top": [
+            162,
+            20,
+            85,
+            150
+          ],
+          "resident": 672
+        },
+        {
+          "step": 11,
+          "t": 1,
+          "version": 11,
+          "mode": "compile",
+          "top": [
+            162,
+            71,
+            150,
+            32
+          ],
+          "resident": 672
+        },
+        {
+          "step": 12,
+          "t": 14,
+          "version": 12,
+          "mode": "compile",
+          "top": [
+            46,
+            111,
+            176,
+            306
+          ],
+          "resident": 672
+        },
+        {
+          "step": 13,
+          "t": -26,
+          "version": 13,
+          "mode": "compile",
+          "top": [
+            150,
+            136,
+            201,
+            266
+          ],
+          "resident": 672
+        },
+        {
+          "step": 14,
+          "t": 28,
+          "version": 14,
+          "mode": "compile",
+          "top": [
+            60,
+            125,
+            190,
+            255
+          ],
+          "resident": 672
+        },
+        {
+          "step": 15,
+          "t": 14,
+          "version": 15,
+          "mode": "compile",
+          "top": [
+            46,
+            176,
+            306,
+            371
+          ],
+          "resident": 672
+        },
+        {
+          "step": 16,
+          "t": 14,
+          "version": 16,
+          "mode": "certified",
+          "top": [
+            176,
+            306,
+            371,
+            436
+          ],
+          "resident": 672
+        },
+        {
+          "step": 17,
+          "t": 26,
+          "version": 17,
+          "mode": "compile",
+          "top": [
+            58,
+            123,
+            188,
+            253
+          ],
+          "resident": 672
+        },
+        {
+          "step": 18,
+          "t": -14,
+          "version": 18,
+          "mode": "compile",
+          "top": [
+            306,
+            150,
+            18,
+            83
+          ],
+          "resident": 672
+        },
+        {
+          "step": 19,
+          "t": -13,
+          "version": 19,
+          "mode": "outside-line",
+          "top": [
+            306,
+            150,
+            1903,
+            85
+          ],
+          "resident": 672
+        },
+        {
+          "step": 20,
+          "t": 0,
+          "version": 20,
+          "mode": "compile",
+          "top": [
+            150,
+            71,
+            32,
+            227
+          ],
+          "resident": 672
+        },
+        {
+          "step": 21,
+          "t": -11,
+          "version": 21,
+          "mode": "compile",
+          "top": [
+            150,
+            306,
+            20,
+            22
+          ],
+          "resident": 672
+        },
+        {
+          "step": 22,
+          "t": 2,
+          "version": 22,
+          "mode": "compile",
+          "top": [
+            34,
+            164,
+            229,
+            294
+          ],
+          "resident": 672
+        },
+        {
+          "step": 23,
+          "t": 27,
+          "version": 23,
+          "mode": "compile",
+          "top": [
+            58,
+            60,
+            123,
+            125
+          ],
+          "resident": 672
+        }
+      ]
+    },
+    {
+      "kind": "hot_small",
+      "n": 64,
+      "T": 24,
+      "B": 0,
+      "rawPayloadBytes": 2056,
+      "rawPages": 2,
+      "projectPages": 1,
+      "certRead": 6,
+      "certWrite": 1,
+      "certTotal": 7,
+      "rawRead": 31,
+      "rawIdealSweepLower": 27,
+      "projRead": 6,
+      "projWrite": 1,
+      "projTotal": 7,
+      "compiledRawSameCertificate": 7,
+      "writerTouches": 5,
+      "writerBytes": 320,
+      "hits": 22,
+      "escapes": 0,
+      "offCalls": 1,
+      "peakResident": 672,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 9473,
+      "buildDot": 4096,
+      "updateDot": 192,
+      "builds": 1,
+      "fullUnionBuilds": 1,
+      "evictedRows": 0,
+      "peakLogicalScratch": 1090,
+      "rawComparisonCount": 1997,
+      "projectedComparisonCount": 1997,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 648
+        },
+        {
+          "step": 1,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 648
+        },
+        {
+          "step": 2,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 648
+        },
+        {
+          "step": 3,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 648
+        },
+        {
+          "step": 4,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 648
+        },
+        {
+          "step": 5,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 656
+        },
+        {
+          "step": 6,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 656
+        },
+        {
+          "step": 7,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 656
+        },
+        {
+          "step": 8,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 656
+        },
+        {
+          "step": 9,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 656
+        },
+        {
+          "step": 10,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 11,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 12,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 13,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 14,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 15,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 16,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 17,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 18,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 664
+        },
+        {
+          "step": 19,
+          "t": 0,
+          "version": 3,
+          "mode": "outside-line",
+          "top": [
+            30,
+            9,
+            21,
+            39
+          ],
+          "resident": 664
+        },
+        {
+          "step": 20,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 672
+        },
+        {
+          "step": 21,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 672
+        },
+        {
+          "step": 22,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 672
+        },
+        {
+          "step": 23,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 672
+        }
+      ]
+    },
+    {
+      "kind": "hot_small",
+      "n": 64,
+      "T": 24,
+      "B": 4,
+      "rawPayloadBytes": 2056,
+      "rawPages": 2,
+      "projectPages": 1,
+      "certRead": 6,
+      "certWrite": 1,
+      "certTotal": 7,
+      "rawRead": 31,
+      "rawIdealSweepLower": 27,
+      "projRead": 6,
+      "projWrite": 1,
+      "projTotal": 7,
+      "compiledRawSameCertificate": 7,
+      "writerTouches": 5,
+      "writerBytes": 320,
+      "hits": 22,
+      "escapes": 0,
+      "offCalls": 1,
+      "peakResident": 736,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 12771,
+      "buildDot": 4096,
+      "updateDot": 192,
+      "builds": 1,
+      "fullUnionBuilds": 1,
+      "evictedRows": 0,
+      "peakLogicalScratch": 1212,
+      "rawComparisonCount": 1997,
+      "projectedComparisonCount": 1997,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 720
+        },
+        {
+          "step": 1,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 720
+        },
+        {
+          "step": 2,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 720
+        },
+        {
+          "step": 3,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 720
+        },
+        {
+          "step": 4,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 720
+        },
+        {
+          "step": 5,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 6,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 7,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 8,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 9,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 10,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 11,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 12,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 13,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 14,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 15,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 16,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 17,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 18,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 728
+        },
+        {
+          "step": 19,
+          "t": 0,
+          "version": 3,
+          "mode": "outside-line",
+          "top": [
+            30,
+            9,
+            21,
+            39
+          ],
+          "resident": 728
+        },
+        {
+          "step": 20,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 736
+        },
+        {
+          "step": 21,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 736
+        },
+        {
+          "step": 22,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 736
+        },
+        {
+          "step": 23,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 736
+        }
+      ]
+    },
+    {
+      "kind": "hot_small",
+      "n": 64,
+      "T": 24,
+      "B": 12,
+      "rawPayloadBytes": 2056,
+      "rawPages": 2,
+      "projectPages": 1,
+      "certRead": 6,
+      "certWrite": 1,
+      "certTotal": 7,
+      "rawRead": 31,
+      "rawIdealSweepLower": 27,
+      "projRead": 6,
+      "projWrite": 1,
+      "projTotal": 7,
+      "compiledRawSameCertificate": 7,
+      "writerTouches": 5,
+      "writerBytes": 320,
+      "hits": 22,
+      "escapes": 0,
+      "offCalls": 1,
+      "peakResident": 880,
+      "staleRejected": 1,
+      "tamperRejected": 1,
+      "comparisons": 22372,
+      "buildDot": 4096,
+      "updateDot": 192,
+      "builds": 1,
+      "fullUnionBuilds": 1,
+      "evictedRows": 0,
+      "peakLogicalScratch": 1466,
+      "rawComparisonCount": 1997,
+      "projectedComparisonCount": 1997,
+      "trace": [
+        {
+          "step": 0,
+          "t": 0,
+          "version": 0,
+          "mode": "compile",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 1,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 2,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 3,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 4,
+          "t": 0,
+          "version": 0,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 5,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 6,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 7,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 8,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 9,
+          "t": 0,
+          "version": 1,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 10,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 11,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 12,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 13,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 14,
+          "t": 0,
+          "version": 2,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 15,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 16,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 17,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 18,
+          "t": 0,
+          "version": 3,
+          "mode": "certified",
+          "top": [
+            30,
+            9,
+            21,
+            11
+          ],
+          "resident": 872
+        },
+        {
+          "step": 19,
+          "t": 0,
+          "version": 3,
+          "mode": "outside-line",
+          "top": [
+            30,
+            9,
+            21,
+            39
+          ],
+          "resident": 872
+        },
+        {
+          "step": 20,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 880
+        },
+        {
+          "step": 21,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 880
+        },
+        {
+          "step": 22,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 880
+        },
+        {
+          "step": 23,
+          "t": 0,
+          "version": 4,
+          "mode": "certified",
+          "top": [
+            30,
+            55,
+            9,
+            21
+          ],
+          "resident": 880
+        }
+      ]
+    }
+  ]
+}

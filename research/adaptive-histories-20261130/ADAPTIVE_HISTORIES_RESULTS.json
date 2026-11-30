@@ -1,0 +1,112 @@
+{
+  "scope": "Exact deterministic finite public request/output tree, branch-dependent reachable world domains, private paid side expires, immutable worlds, public transcript retained as control context; state tags mutable; no free private history, no physical cost. Unrolled tree only, no free DAG merge.",
+  "cases": 500,
+  "comparisons": 1232,
+  "strictStaticGaps": 71,
+  "domainStrict": 228,
+  "replayChecks": 11263,
+  "producerChecks": 500,
+  "producerGaps": 241,
+  "witness": {
+    "node": {
+      "edges": [
+        {
+          "s": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "f": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "next": {
+            "0": {
+              "edges": [
+                {
+                  "s": [
+                    1,
+                    1,
+                    0,
+                    1
+                  ],
+                  "f": [
+                    1,
+                    0,
+                    1,
+                    1
+                  ],
+                  "next": {
+                    "0": {
+                      "edges": []
+                    },
+                    "1": {
+                      "edges": []
+                    }
+                  }
+                }
+              ]
+            },
+            "1": {
+              "edges": [
+                {
+                  "s": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "f": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "next": {
+                    "0": {
+                      "edges": []
+                    },
+                    "1": {
+                      "edges": []
+                    }
+                  }
+                },
+                {
+                  "s": [
+                    1,
+                    1,
+                    0,
+                    1
+                  ],
+                  "f": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ],
+                  "next": {
+                    "0": {
+                      "edges": []
+                    },
+                    "1": {
+                      "edges": []
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "n": 4,
+    "dyn": 2,
+    "static": 2
+  },
+  "exhaustive": 4096,
+  "exhaustiveGaps": 528,
+  "relayChecks": 180228
+}

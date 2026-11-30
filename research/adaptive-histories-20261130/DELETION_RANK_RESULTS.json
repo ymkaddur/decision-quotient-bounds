@@ -1,0 +1,18 @@
+{
+  "scope": "Exact linear and information lower bound for normalized top-k mixtures with known fixed positive weights/order, independent hidden marks, identity-only deletions and no subsequent acquisition of original marks. B>=1 yields rank of entire top-(k+B) union across menu. Writer-supplied deleted/fresh information can change lower bound. No native model.",
+  "baseRankChecks": 36,
+  "finiteSignatures": 4923,
+  "cases": 300,
+  "queries": 915,
+  "deletionRows": 10235,
+  "strict": 257,
+  "example": [
+    7,
+    3,
+    1,
+    2,
+    2,
+    6
+  ],
+  "maxRank": 9
+}
