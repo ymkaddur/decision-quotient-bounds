@@ -1,0 +1,31 @@
+{
+  "scope": "Exact rational check of sharp Hilbert projective distance to total variation inequality and bounded expected policy regret on common feasible menu; positive matrix ratio nonexpansiveness. Birkhoff strict contraction quoted under positive finite diameter, not tested as a universal guarantee. No robust feasibility relaxation.",
+  "cases": 1200,
+  "comparisons": 3593,
+  "equalities": 3,
+  "contractionControls": 1200,
+  "maxRegret": 6.3,
+  "sharpTwoPoint": {
+    "p": [
+      3,
+      1
+    ],
+    "q": [
+      1,
+      3
+    ],
+    "TV": 0.5
+  },
+  "supportFalsifier": {
+    "p": [
+      1,
+      0
+    ],
+    "q": [
+      999,
+      1
+    ],
+    "smallTV": 0.001,
+    "exactSuccessDifferent": true
+  }
+}

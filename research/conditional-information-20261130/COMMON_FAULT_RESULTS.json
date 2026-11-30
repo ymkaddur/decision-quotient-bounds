@@ -1,0 +1,203 @@
+{
+  "maximalReduction": {
+    "scope": "For pure robust transcript feasibility under monotone arbitrary corruption, every legal F extends to size k, so only maximal fault assignments are needed. Costs, output and legal readers independent of F. Full replay still includes all legal F. Not probabilistic.",
+    "witness": {
+      "minimalA": [
+        0
+      ],
+      "minimalB": [
+        1,
+        2
+      ],
+      "domains": 2,
+      "budget": 1,
+      "sameMaximal": [
+        1,
+        2
+      ]
+    }
+  },
+  "separations": {
+    "adaptive": {
+      "model": {
+        "n": 4,
+        "p": 3,
+        "D": 0,
+        "k": 0,
+        "mask": 15,
+        "v": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "ok": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "price": [
+          1,
+          1,
+          1
+        ],
+        "dom": [
+          0,
+          0,
+          0
+        ],
+        "raw": 4
+      },
+      "adaptive": 2,
+      "static": 3,
+      "policy": {
+        "read": 0,
+        "branches": {
+          "0": {
+            "read": 1,
+            "branches": {
+              "0": {
+                "emit": 1
+              },
+              "1": {
+                "emit": 2
+              }
+            }
+          },
+          "1": {
+            "read": 2,
+            "branches": {
+              "0": {
+                "emit": 4
+              },
+              "1": {
+                "emit": 8
+              }
+            }
+          }
+        }
+      }
+    },
+    "sharedFault": {
+      "model": {
+        "n": 2,
+        "p": 3,
+        "D": 1,
+        "k": 1,
+        "v": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "ok": [
+          1,
+          2
+        ],
+        "price": [
+          1,
+          1,
+          1
+        ],
+        "dom": [
+          1,
+          1,
+          1
+        ],
+        "raw": 5
+      },
+      "adaptive": 5,
+      "emptyClause": true
+    }
+  },
+  "scope": "Finite common-success relation, fixed hidden world and persistent at-most-k overlapping fault domains, per-page arbitrary corruption and one immutable read per page. Exact static hypergraph of minimal incompatible sets with per-world fault assignments vs explicit transcript enumeration; exact causal antichain and maximal-fault DP vs full fault-scenario DP, trusted raw fallback, independent replay. All costs synthetic; no learned model.",
+  "cases": 160,
+  "staticTests": 3968,
+  "adaptiveStrict": 0,
+  "nodes": [
+    9288,
+    9288,
+    8460
+  ],
+  "maxSizes": [
+    15,
+    20,
+    15
+  ],
+  "clauseCount": 114,
+  "paths": 211,
+  "emptyClauses": 53,
+  "rawWins": 56,
+  "earlyWins": 61,
+  "witness": null,
+  "triple": [
+    3,
+    6,
+    5
+  ],
+  "exponential": [
+    {
+      "domains": 2,
+      "budget": 1,
+      "labels": 2
+    },
+    {
+      "domains": 4,
+      "budget": 2,
+      "labels": 4
+    },
+    {
+      "domains": 6,
+      "budget": 3,
+      "labels": 8
+    },
+    {
+      "domains": 8,
+      "budget": 4,
+      "labels": 16
+    },
+    {
+      "domains": 10,
+      "budget": 5,
+      "labels": 32
+    },
+    {
+      "domains": 12,
+      "budget": 6,
+      "labels": 64
+    },
+    {
+      "domains": 14,
+      "budget": 7,
+      "labels": 128
+    },
+    {
+      "domains": 16,
+      "budget": 8,
+      "labels": 256
+    }
+  ]
+}
