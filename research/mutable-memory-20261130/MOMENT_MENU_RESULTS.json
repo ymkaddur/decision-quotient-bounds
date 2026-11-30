@@ -1,0 +1,303 @@
+{
+  "scope": "Synthetic adaptive exact dyadic attention, actual packed int4 raw columns and serialized projected checkpoint; targeted one-reader plus both possible future branch bases, disk bucket comparator (one persistent page, scratch bypass) and optimal raw sweep retention bound. Common backing writer touches/receipt separate; no physical I/O, latency, DLL, real model or global optimum.",
+  "results": [
+    {
+      "pattern": "stable_then_one_expansion",
+      "rawBytes": 133120,
+      "rawStoredPages": 34,
+      "projectReads": 68,
+      "projectWrites": 1,
+      "totalProjectionPages": 69,
+      "rawScanReads": 237,
+      "rawBestScanReads": 227,
+      "bucketReads": 60,
+      "bucketWrites": 15,
+      "totalBucketPages": 75,
+      "compiledRawSameProjectionPages": 69,
+      "commonWriterPageTouches": 178,
+      "writerReceiptBytes": 352,
+      "targetedTransientStateBytes": 1792,
+      "broadInitialStateBytes": 4376,
+      "broadExpansionStateBytes": 7096,
+      "persistentStateBytes": 840,
+      "bucketSummaryBytes": 8704,
+      "bucketStoredPages": 4,
+      "checkpointBytes": 840,
+      "escapes": 1,
+      "buildOps": 3063638,
+      "updateOps": 306,
+      "rawCompileVisits": 32766,
+      "trace": [
+        {
+          "t": 0,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 1,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 2,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 3,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 4,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 5,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 6,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 7,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 8,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 9,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 10,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 11,
+          "compiled": false,
+          "mask": 2,
+          "top": [
+            9,
+            0
+          ],
+          "residentBytes": 840
+        }
+      ]
+    },
+    {
+      "pattern": "frequent_expansion",
+      "rawBytes": 133120,
+      "rawStoredPages": 34,
+      "projectReads": 398,
+      "projectWrites": 1,
+      "totalProjectionPages": 399,
+      "rawScanReads": 397,
+      "rawBestScanReads": 387,
+      "bucketReads": 77,
+      "bucketWrites": 15,
+      "totalBucketPages": 92,
+      "compiledRawSameProjectionPages": 399,
+      "commonWriterPageTouches": 178,
+      "writerReceiptBytes": 352,
+      "targetedTransientStateBytes": 1792,
+      "broadInitialStateBytes": 4376,
+      "broadExpansionStateBytes": 7096,
+      "persistentStateBytes": 840,
+      "bucketSummaryBytes": 8704,
+      "bucketStoredPages": 4,
+      "checkpointBytes": 840,
+      "escapes": 11,
+      "buildOps": 18381760,
+      "updateOps": 306,
+      "rawCompileVisits": 196596,
+      "trace": [
+        {
+          "t": 0,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 1,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 2,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 3,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 4,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 5,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 6,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 7,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 8,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 9,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 10,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        },
+        {
+          "t": 11,
+          "compiled": true,
+          "mask": 2,
+          "top": [
+            0,
+            12
+          ],
+          "residentBytes": 840
+        }
+      ]
+    }
+  ]
+}

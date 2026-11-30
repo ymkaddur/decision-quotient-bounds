@@ -1,0 +1,208 @@
+{
+  "scope": "Finite deterministic public request tree, immutable worlds, side information revealed per edge then expires, exact outputs and mutable labels; all future request branches required; encoder sees world or paid producer partition. No physical cost. Tree not DAG merge; side info not free in production.",
+  "exhaustive": 4096,
+  "random": 500,
+  "comparisons": 8692,
+  "visits": 4365715,
+  "staticGaps": 96,
+  "branchGaps": 38,
+  "antichainChecks": 8192,
+  "replayChecks": 35014,
+  "producerChecks": 500,
+  "producerImpossible": 171,
+  "localWitness": {
+    "n": 5,
+    "K": 3,
+    "tree": {
+      "edges": [
+        {
+          "s": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "f": [
+            0,
+            2,
+            0,
+            0,
+            2
+          ],
+          "child": {
+            "edges": [
+              {
+                "s": [
+                  0,
+                  1,
+                  1,
+                  2,
+                  0
+                ],
+                "f": [
+                  2,
+                  0,
+                  1,
+                  2,
+                  1
+                ],
+                "child": {
+                  "edges": []
+                }
+              },
+              {
+                "s": [
+                  1,
+                  1,
+                  2,
+                  1,
+                  1
+                ],
+                "f": [
+                  0,
+                  0,
+                  2,
+                  2,
+                  2
+                ],
+                "child": {
+                  "edges": []
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "witness": {
+      "p": [
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "plan": [
+        {
+          "p": [
+            0,
+            1,
+            0,
+            2,
+            2
+          ],
+          "sub": [
+            {
+              "p": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "sub": []
+            },
+            {
+              "p": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "sub": []
+            }
+          ]
+        }
+      ],
+      "frontier": 3
+    },
+    "staticWidth": 3,
+    "independentVisits": 87
+  },
+  "relay": [
+    {
+      "n": 2,
+      "staticBits": 2,
+      "dynamicBits": 1,
+      "stepChecks": 8,
+      "staticConflictsChecked": 6
+    },
+    {
+      "n": 3,
+      "staticBits": 3,
+      "dynamicBits": 1,
+      "stepChecks": 24,
+      "staticConflictsChecked": 28
+    },
+    {
+      "n": 4,
+      "staticBits": 4,
+      "dynamicBits": 1,
+      "stepChecks": 64,
+      "staticConflictsChecked": 120
+    },
+    {
+      "n": 5,
+      "staticBits": 5,
+      "dynamicBits": 1,
+      "stepChecks": 160,
+      "staticConflictsChecked": 496
+    },
+    {
+      "n": 6,
+      "staticBits": 6,
+      "dynamicBits": 1,
+      "stepChecks": 384,
+      "staticConflictsChecked": 2016
+    },
+    {
+      "n": 7,
+      "staticBits": 7,
+      "dynamicBits": 1,
+      "stepChecks": 896,
+      "staticConflictsChecked": 8128
+    },
+    {
+      "n": 8,
+      "staticBits": 8,
+      "dynamicBits": 1,
+      "stepChecks": 2048,
+      "staticConflictsChecked": 32640
+    },
+    {
+      "n": 9,
+      "staticBits": 9,
+      "dynamicBits": 1,
+      "stepChecks": 4608,
+      "staticConflictsChecked": 0
+    },
+    {
+      "n": 10,
+      "staticBits": 10,
+      "dynamicBits": 1,
+      "stepChecks": 10240,
+      "staticConflictsChecked": 0
+    },
+    {
+      "n": 11,
+      "staticBits": 11,
+      "dynamicBits": 1,
+      "stepChecks": 22528,
+      "staticConflictsChecked": 0
+    },
+    {
+      "n": 12,
+      "staticBits": 12,
+      "dynamicBits": 1,
+      "stepChecks": 49152,
+      "staticConflictsChecked": 0
+    }
+  ],
+  "C5": {
+    "staticLabels": 3,
+    "dynamicLabels": 2,
+    "replay": 25
+  }
+}
