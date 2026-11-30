@@ -1,0 +1,23 @@
+{
+  "scope": "Exact rational zonotope bounds for continuous independent box latents, exact integer attainable-pair DP for ReLU(g)*u over full row sums. No native FP, no learned model. Independent brute hull and integer enumeration.",
+  "cases": 420,
+  "bruteWorlds": 71682,
+  "dpTransitions": 96895,
+  "dpStates": 83950,
+  "correlatedStrict": 220,
+  "integralityGaps": 72,
+  "constant": 139,
+  "polygonChecks": 5549,
+  "maxPairs": 2246,
+  "witness": {
+    "g": "1+2t",
+    "u": "3-2t",
+    "t": [
+      0,
+      1
+    ],
+    "independentUpper": "9",
+    "continuousUpper": "4/1",
+    "integerUpper": "3"
+  }
+}
