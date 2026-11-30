@@ -1,0 +1,15 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "theorems": [
+    "lower",
+    "attained",
+    "coupled_upper",
+    "correlation_gap"
+  ],
+  "axioms": "'ColdCover.lower' depends on axioms: [propext, Quot.sound]\n'ColdCover.attained' depends on axioms: [propext, Quot.sound]\n'ColdCover.coupled_upper' depends on axioms: [propext, Quot.sound]\n'ColdCover.correlation_gap' does not depend on any axioms\n",
+  "source_sha256": "cb687793a0e1306663d8402ce222041cd5053c35e54389c91b4c45c12fdc3764",
+  "object_sha256": "7a177589cfc51c0b4e5e1cb8b226a9537d2795d559fbec4b8549b70ebfdecc77",
+  "root_source_sha256": "d1e6abba91e710d3b6c3fe14458ae5b1be6e2cef7d3b6342ea2a253e511c280f",
+  "conditions": "unconstrained scratch for independent gap proof; bounded-scratch cover is checked by Python enumeration"
+}
