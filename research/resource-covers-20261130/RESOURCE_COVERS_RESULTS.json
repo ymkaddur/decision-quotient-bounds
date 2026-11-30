@@ -1,0 +1,233 @@
+{
+  "scope": "Controlled closed covers for finite deterministic hidden machines: common legal request/reader choice before paid observation, exact output, successor cell, latency/scratch/price cap per step. Initial producer fibers must be contained in cells; no free initial world. Independent exhaustive table enumeration on E=1,K<=2; unbounded horizon via reachable closure. Synthetic costs only.",
+  "initialCases": [
+    {
+      "fibers": [
+        7
+      ],
+      "cover": null,
+      "partition": null,
+      "initial": null
+    },
+    {
+      "fibers": [
+        3,
+        4
+      ],
+      "cover": 2,
+      "partition": null,
+      "initial": [
+        0,
+        1
+      ]
+    },
+    {
+      "fibers": [
+        5,
+        2
+      ],
+      "cover": null,
+      "partition": null,
+      "initial": null
+    },
+    {
+      "fibers": [
+        1,
+        6
+      ],
+      "cover": 2,
+      "partition": null,
+      "initial": [
+        0,
+        1
+      ]
+    },
+    {
+      "fibers": [
+        1,
+        2,
+        4
+      ],
+      "cover": 2,
+      "partition": 3,
+      "initial": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "hypergraph": {
+    "pairFeasible": [
+      1,
+      1,
+      1
+    ],
+    "triple": null,
+    "typed": 2,
+    "typedCells": [
+      3,
+      60
+    ]
+  },
+  "cases": 400,
+  "comparisons": 60,
+  "machineTests": 12204,
+  "strict": 10,
+  "restricted": 131,
+  "priceGaps": 188,
+  "replayChecks": 1031,
+  "witness": {
+    "M": {
+      "n": 4,
+      "E": 1,
+      "act": [
+        [
+          [
+            {
+              "obs": 1,
+              "out": 0,
+              "next": 3,
+              "legal": true,
+              "lat": 2,
+              "scratch": 2,
+              "price": 1
+            },
+            {
+              "obs": 0,
+              "out": 0,
+              "next": 0,
+              "legal": true,
+              "lat": 2,
+              "scratch": 2,
+              "price": 1
+            },
+            {
+              "obs": 1,
+              "out": 0,
+              "next": 2,
+              "legal": true,
+              "lat": 1,
+              "scratch": 1,
+              "price": 3
+            },
+            {
+              "obs": 0,
+              "out": 1,
+              "next": 3,
+              "legal": true,
+              "lat": 2,
+              "scratch": 1,
+              "price": 3
+            }
+          ],
+          [
+            {
+              "obs": 0,
+              "out": 0,
+              "next": 1,
+              "legal": false,
+              "lat": 1,
+              "scratch": 2,
+              "price": 3
+            },
+            {
+              "obs": 0,
+              "out": 0,
+              "next": 3,
+              "legal": true,
+              "lat": 2,
+              "scratch": 2,
+              "price": 2
+            },
+            {
+              "obs": 1,
+              "out": 0,
+              "next": 2,
+              "legal": true,
+              "lat": 1,
+              "scratch": 1,
+              "price": 3
+            },
+            {
+              "obs": 1,
+              "out": 1,
+              "next": 3,
+              "legal": false,
+              "lat": 2,
+              "scratch": 2,
+              "price": 2
+            }
+          ]
+        ]
+      ]
+    },
+    "init": [
+      7,
+      8
+    ],
+    "C": {
+      "lat": 2,
+      "scratch": 2,
+      "price": 4
+    },
+    "cover": {
+      "K": 2,
+      "cells": [
+        7,
+        12
+      ],
+      "T": [
+        [
+          {
+            "a": 0,
+            "R": [
+              {
+                "obs": 1,
+                "out": 0,
+                "image": 12,
+                "to": 1
+              },
+              {
+                "obs": 0,
+                "out": 0,
+                "image": 1,
+                "to": 0
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "a": 0,
+            "R": [
+              {
+                "obs": 1,
+                "out": 0,
+                "image": 4,
+                "to": 0
+              },
+              {
+                "obs": 0,
+                "out": 1,
+                "image": 8,
+                "to": 1
+              }
+            ]
+          }
+        ]
+      ],
+      "init": [
+        0,
+        1
+      ],
+      "tests": 59,
+      "safe": 11
+    },
+    "partition": {
+      "K": null,
+      "tests": 41,
+      "safe": 11
+    }
+  }
+}
