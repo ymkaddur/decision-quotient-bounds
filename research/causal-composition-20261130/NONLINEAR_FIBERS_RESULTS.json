@@ -1,0 +1,31 @@
+{
+  "scope": "Exact integer star fiber with two successive ReLU-times-linear consumers; BigInt piecewise quadratic support and preimages. Second observation must actually be paid or supplied; not a free native output. Separate independent synthetic primitive-gate aggregation, not SwiGLU or backend equivalence.",
+  "cases": 1129,
+  "empty": 71,
+  "thresholdChecks": 2258,
+  "equalityChecks": 1129,
+  "constantAfter": 473,
+  "ambiguous": 623,
+  "maxIntervals": 2,
+  "largeWitness": {
+    "range": "[-10^18,10^18]",
+    "observation": "t^2=1",
+    "fiber": [
+      -1,
+      1
+    ],
+    "nextEven": [
+      1,
+      1
+    ],
+    "nextOdd": [
+      -1,
+      1
+    ]
+  },
+  "fusedReLU": {
+    "rows": 64,
+    "groups": 4,
+    "inputs": 1089
+  }
+}

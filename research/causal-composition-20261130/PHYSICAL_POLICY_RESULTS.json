@@ -1,0 +1,4406 @@
+{
+  "scope": "Exact finite expected cost with immutable versioned pages, explicit resident IDs/values, charged checkpoint writes/restores, capacity on page slots, bounded scratch per stage, K extra memory labels, no free history; actual policies replayed. Exogenous stage and cost, at most one read of a page per stage, eviction only at stage boundary; no physical latency or native I/O.",
+  "examples": [
+    {
+      "name": "voluntary_from_resolved_root",
+      "model": {
+        "W": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "cost": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "N": 4,
+        "P": 2,
+        "T": 2,
+        "weight": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cap": 1,
+        "scratch": 2,
+        "K": 1,
+        "checkpoint": false,
+        "restore": 1,
+        "write": 1,
+        "evict": 0
+      },
+      "results": {
+        "optimal": {
+          "cost": 4,
+          "mean": 1,
+          "states": 23,
+          "localStates": 151,
+          "planCount": 271,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 1,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 1,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 1,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 1,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 2,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 2,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "earliest": {
+          "cost": 16,
+          "mean": 4,
+          "states": 2,
+          "localStates": 10,
+          "planCount": 10,
+          "mergeEvents": 0,
+          "perWorld": [
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            },
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 4,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "forget": {
+          "cost": 16,
+          "mean": 4,
+          "states": 2,
+          "localStates": 18,
+          "planCount": 18,
+          "mergeEvents": 0,
+          "perWorld": [
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            },
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 4,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "independent": {
+          "optimal": {
+            "cost": 4,
+            "leaves": 243
+          },
+          "earliest": {
+            "cost": 16,
+            "leaves": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "free_reordering_erases_early_gap",
+      "model": {
+        "W": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        "cost": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "N": 4,
+        "P": 2,
+        "T": 2,
+        "weight": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cap": 1,
+        "scratch": 2,
+        "K": 1,
+        "checkpoint": false,
+        "restore": 1,
+        "write": 1,
+        "evict": 0
+      },
+      "results": {
+        "optimal": {
+          "cost": 8,
+          "mean": 2,
+          "states": 36,
+          "localStates": 251,
+          "planCount": 371,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 3,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 3,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "earliest": {
+          "cost": 8,
+          "mean": 2,
+          "states": 16,
+          "localStates": 131,
+          "planCount": 237,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 3,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 0,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 0,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 3,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "forget": {
+          "cost": 24,
+          "mean": 6,
+          "states": 2,
+          "localStates": 18,
+          "planCount": 18,
+          "mergeEvents": 0,
+          "perWorld": [
+            {
+              "source": 3,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 6,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 3,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 6,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 3,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 6,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 3,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 6,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 4,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 4,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "independent": {
+          "optimal": {
+            "cost": 8,
+            "leaves": 202
+          },
+          "earliest": {
+            "cost": 8,
+            "leaves": 85
+          }
+        }
+      }
+    },
+    {
+      "name": "summary_and_cache",
+      "model": {
+        "W": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        "cost": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "N": 4,
+        "P": 2,
+        "T": 2,
+        "weight": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cap": 1,
+        "scratch": 2,
+        "K": 2,
+        "checkpoint": false,
+        "restore": 1,
+        "write": 1,
+        "evict": 0
+      },
+      "results": {
+        "optimal": {
+          "cost": 8,
+          "mean": 2,
+          "states": 279,
+          "localStates": 1897,
+          "planCount": 3352,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 2,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            1
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            1
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 2,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "earliest": {
+          "cost": 8,
+          "mean": 2,
+          "states": 58,
+          "localStates": 486,
+          "planCount": 1877,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 2,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 0,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            1
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 0,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            1
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 2,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "forget": {
+          "cost": 24,
+          "mean": 6,
+          "states": 2,
+          "localStates": 18,
+          "planCount": 18,
+          "mergeEvents": 0,
+          "perWorld": [
+            {
+              "source": 3,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 6,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 3,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 6,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 3,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 6,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 3,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 6,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 4,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 4,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "independent": {
+          "optimal": {
+            "cost": 8,
+            "leaves": 2896
+          },
+          "earliest": {
+            "cost": 8,
+            "leaves": 1312
+          }
+        }
+      }
+    },
+    {
+      "name": "expired_source_checkpoint",
+      "model": {
+        "W": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "cost": [
+          [
+            1
+          ],
+          [
+            null
+          ]
+        ],
+        "N": 4,
+        "P": 1,
+        "T": 2,
+        "weight": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cap": 0,
+        "scratch": 1,
+        "K": 1,
+        "checkpoint": true,
+        "restore": 2,
+        "write": 1,
+        "evict": 0
+      },
+      "results": {
+        "optimal": {
+          "cost": 13,
+          "mean": 3.25,
+          "states": 17,
+          "localStates": 63,
+          "planCount": 71,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 1,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 1,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 1,
+              "writes": 1,
+              "evictions": 0,
+              "readCost": 3,
+              "writeCost": 1,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 1,
+              "writes": 1,
+              "evictions": 0,
+              "readCost": 3,
+              "writeCost": 1,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 1,
+              "restore": 1,
+              "writes": 1,
+              "evictions": 0,
+              "readCost": 3,
+              "writeCost": 1,
+              "evictCost": 0,
+              "peakScratch": 1
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 2,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  0,
+                  0
+                ],
+                [
+                  -1,
+                  0,
+                  0
+                ],
+                [
+                  -1,
+                  0,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "write": 1,
+                      "evict": 0
+                    },
+                    "2": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "write": 1,
+                      "evict": 0
+                    },
+                    "3": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "write": 1,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 2,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 2
+                },
+                {
+                  "w": 3,
+                  "output": 3
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "restore",
+                  "cost": 2,
+                  "branches": {
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "2": {
+                      "op": "commit",
+                      "value": 2,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "3": {
+                      "op": "commit",
+                      "value": 3,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "earliest": {
+          "cost": null,
+          "states": 2,
+          "localStates": 2,
+          "planCount": 1
+        },
+        "no_checkpoint": {
+          "cost": null,
+          "states": 2,
+          "localStates": 6,
+          "planCount": 5
+        },
+        "forget": {
+          "cost": null,
+          "states": 2,
+          "localStates": 6,
+          "planCount": 5
+        },
+        "independent": {
+          "optimal": {
+            "cost": 13,
+            "leaves": 17
+          },
+          "earliest": {
+            "cost": null,
+            "leaves": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "nonlinear_future_and_checkpoint",
+      "model": {
+        "W": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        "cost": [
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            3
+          ]
+        ],
+        "N": 4,
+        "P": 2,
+        "T": 2,
+        "weight": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cap": 1,
+        "scratch": 2,
+        "K": 1,
+        "checkpoint": true,
+        "restore": 1,
+        "write": 1,
+        "evict": 1
+      },
+      "results": {
+        "optimal": {
+          "cost": 8,
+          "mean": 2,
+          "states": 421,
+          "localStates": 2239,
+          "planCount": 8969,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 3,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 3,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "earliest": {
+          "cost": 12,
+          "mean": 3,
+          "states": 640,
+          "localStates": 3010,
+          "planCount": 3314,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 4,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 3,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 3,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 3,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "no_checkpoint": {
+          "cost": 8,
+          "mean": 2,
+          "states": 35,
+          "localStates": 148,
+          "planCount": 232,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 3,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            0,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 3,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "independent": {
+          "optimal": {
+            "cost": 8,
+            "leaves": 13770
+          },
+          "earliest": {
+            "cost": 12,
+            "leaves": 648
+          }
+        }
+      }
+    },
+    {
+      "name": "three_stage_eviction",
+      "model": {
+        "W": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "cost": [
+          [
+            1,
+            9
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "N": 4,
+        "P": 2,
+        "T": 3,
+        "weight": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "cap": 1,
+        "scratch": 2,
+        "K": 1,
+        "checkpoint": false,
+        "restore": 1,
+        "write": 1,
+        "evict": 1
+      },
+      "results": {
+        "optimal": {
+          "cost": 9,
+          "mean": 2.25,
+          "states": 35,
+          "localStates": 226,
+          "planCount": 562,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 1,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 1,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 2,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 2,
+              "nextCohorts": 3,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                },
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 1
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 3,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "earliest": {
+          "cost": 9,
+          "mean": 2.25,
+          "states": 35,
+          "localStates": 226,
+          "planCount": 544,
+          "mergeEvents": 1,
+          "perWorld": [
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 1
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 1,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 1,
+              "peakScratch": 2
+            },
+            {
+              "source": 2,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 2,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 2,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 2,
+              "nextCohorts": 3,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                },
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 1
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 3,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "commit",
+                  "value": 0,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                },
+                {
+                  "op": "commit",
+                  "value": 1,
+                  "out": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "write": 0,
+                  "evict": 0
+                }
+              ]
+            }
+          ]
+        },
+        "forget": {
+          "cost": 80,
+          "mean": 20,
+          "states": 3,
+          "localStates": 27,
+          "planCount": 27,
+          "mergeEvents": 0,
+          "perWorld": [
+            {
+              "source": 4,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 20,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 4,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 20,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 4,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 20,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            },
+            {
+              "source": 4,
+              "restore": 0,
+              "writes": 0,
+              "evictions": 0,
+              "readCost": 20,
+              "writeCost": 0,
+              "evictCost": 0,
+              "peakScratch": 2
+            }
+          ],
+          "stages": [
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 0
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 1,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 1
+                },
+                {
+                  "w": 3,
+                  "output": 0
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 0,
+                  "kind": "source",
+                  "cost": 9,
+                  "branches": {
+                    "0": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    },
+                    "1": {
+                      "op": "read",
+                      "p": 1,
+                      "kind": "source",
+                      "cost": 1,
+                      "branches": {
+                        "0": {
+                          "op": "commit",
+                          "value": 1,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        },
+                        "1": {
+                          "op": "commit",
+                          "value": 0,
+                          "out": [
+                            -1,
+                            -1,
+                            0
+                          ],
+                          "write": 0,
+                          "evict": 0
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "cohorts": 1,
+              "nextCohorts": 1,
+              "states": [
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ],
+                [
+                  -1,
+                  -1,
+                  0
+                ]
+              ],
+              "commits": [
+                {
+                  "w": 0,
+                  "output": 0
+                },
+                {
+                  "w": 1,
+                  "output": 1
+                },
+                {
+                  "w": 2,
+                  "output": 0
+                },
+                {
+                  "w": 3,
+                  "output": 1
+                }
+              ],
+              "trees": [
+                {
+                  "op": "read",
+                  "p": 1,
+                  "kind": "source",
+                  "cost": 9,
+                  "branches": {
+                    "0": {
+                      "op": "commit",
+                      "value": 0,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    },
+                    "1": {
+                      "op": "commit",
+                      "value": 1,
+                      "out": [
+                        -1,
+                        -1,
+                        0
+                      ],
+                      "write": 0,
+                      "evict": 0
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "cases": 24,
+  "strict": 5,
+  "bruteLeaves": 275607,
+  "checkpointCases": 4
+}
