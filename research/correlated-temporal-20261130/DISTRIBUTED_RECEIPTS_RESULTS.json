@@ -1,0 +1,120 @@
+{
+  "scope": "Deterministic simultaneous one-way producer messages from private local observations, decoder side info unavailable to senders unless explicitly disclosed. Exact global pair-conflict criterion and Pareto of message alphabet sizes; compare independent enumeration of actual maps. No multi-round optimum, authenticated transport or physical communication measurement.",
+  "cases": 400,
+  "comparisons": 1600,
+  "pairs": 10467,
+  "impossible": 140,
+  "localInsufficient": 50,
+  "feedbackGaps": 16,
+  "witness": {
+    "W": [
+      {
+        "c": 0,
+        "u": 1,
+        "v": 1,
+        "f": 0
+      },
+      {
+        "c": 2,
+        "u": 0,
+        "v": 1,
+        "f": 1
+      },
+      {
+        "c": 1,
+        "u": 0,
+        "v": 1,
+        "f": 1
+      },
+      {
+        "c": 0,
+        "u": 0,
+        "v": 0,
+        "f": 1
+      },
+      {
+        "c": 2,
+        "u": 1,
+        "v": 1,
+        "f": 1
+      }
+    ],
+    "r": {
+      "F": [
+        {
+          "k": 1,
+          "l": 2,
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "q": [
+            0,
+            1
+          ]
+        },
+        {
+          "k": 2,
+          "l": 1,
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "q": [
+            0,
+            0
+          ]
+        }
+      ],
+      "pairs": 10,
+      "local": [
+        1,
+        1
+      ]
+    }
+  },
+  "C5": [
+    {
+      "k": 3,
+      "l": 1,
+      "p": [
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "q": [
+        0
+      ]
+    }
+  ],
+  "synergy": [
+    {
+      "k": 1,
+      "l": 2,
+      "p": [
+        0,
+        0
+      ],
+      "q": [
+        0,
+        1
+      ]
+    },
+    {
+      "k": 2,
+      "l": 1,
+      "p": [
+        0,
+        1
+      ],
+      "q": [
+        0,
+        0
+      ]
+    }
+  ]
+}

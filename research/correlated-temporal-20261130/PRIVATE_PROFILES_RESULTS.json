@@ -1,0 +1,22 @@
+{
+  "scope": "Finite deterministic causal prefix policy families, privately observable signal cells, common finite continuation menu of hidden-state cost vectors, rectangular continuation conditioned on sufficient latent boundary. Exact directed universal loss gap (possibly infinity); independent policy enumeration. No stochastic expected-value or native timing claim.",
+  "cases": 14400,
+  "finite": 12141,
+  "infinite": 2259,
+  "strict": 1266,
+  "sep": 14400,
+  "menuChecks": 76800,
+  "families": 600,
+  "familySeparators": 272,
+  "unbounded": 328,
+  "nonzero": 242,
+  "strictInfo": 44,
+  "correlation": [
+    2,
+    1
+  ],
+  "privateInformation": [
+    1,
+    0
+  ]
+}
