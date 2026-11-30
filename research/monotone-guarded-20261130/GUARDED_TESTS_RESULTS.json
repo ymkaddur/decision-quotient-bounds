@@ -1,0 +1,113 @@
+{
+  "scope": "Finite guarded stochastic resource states; exact rational weighted test closure with arbitrary state-dependent probabilities/legality/observations and nonlinear state transitions, vs explicit full posterior. Terminal worst preserved by cost distribution indicators; robust-public requests and deterministic policies; not finite-bit minimality or physical timing.",
+  "cases": 100,
+  "valid": 100,
+  "strict": 50,
+  "evals": 185850,
+  "nodes": 12244,
+  "refNodes": 13685,
+  "rankHist": {
+    "3,3,3,3": 50,
+    "9,9,9,9": 50
+  },
+  "witness": {
+    "a": {
+      "expected": "2964",
+      "worst": 4,
+      "denominator": 1216,
+      "nodes": 128,
+      "trans": 128,
+      "evals": 1304,
+      "hits": 1,
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "b": {
+      "expected": "2964",
+      "worst": 4,
+      "denominator": 1216,
+      "nodes": 135,
+      "trans": 134,
+      "evals": 0,
+      "hits": 0,
+      "ranks": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "moments": [
+    {
+      "k": 0,
+      "denominator": "1",
+      "probabilityNumeratorDifference": "-1"
+    },
+    {
+      "k": 1,
+      "denominator": "8",
+      "probabilityNumeratorDifference": "2"
+    },
+    {
+      "k": 2,
+      "denominator": "108",
+      "probabilityNumeratorDifference": "-6"
+    },
+    {
+      "k": 3,
+      "denominator": "2048",
+      "probabilityNumeratorDifference": "24"
+    },
+    {
+      "k": 4,
+      "denominator": "50000",
+      "probabilityNumeratorDifference": "-120"
+    },
+    {
+      "k": 5,
+      "denominator": "1492992",
+      "probabilityNumeratorDifference": "720"
+    },
+    {
+      "k": 6,
+      "denominator": "52706752",
+      "probabilityNumeratorDifference": "-5040"
+    },
+    {
+      "k": 7,
+      "denominator": "2147483648",
+      "probabilityNumeratorDifference": "40320"
+    },
+    {
+      "k": 8,
+      "denominator": "99179645184",
+      "probabilityNumeratorDifference": "-362880"
+    },
+    {
+      "k": 9,
+      "denominator": "5120000000000",
+      "probabilityNumeratorDifference": "3628800"
+    },
+    {
+      "k": 10,
+      "denominator": "292159150705664",
+      "probabilityNumeratorDifference": "-39916800"
+    },
+    {
+      "k": 11,
+      "denominator": "18260173718028288",
+      "probabilityNumeratorDifference": "479001600"
+    },
+    {
+      "k": 12,
+      "denominator": "1240576436601868288",
+      "probabilityNumeratorDifference": "-6227020800"
+    }
+  ],
+  "rankChecks": 110
+}

@@ -1,3 +1,5 @@
 import DecisionQuotient.SoftmaxKL
 import DecisionQuotient.PairwiseContrast
 import DecisionQuotient.CommonModeCancellation
+import DecisionQuotient.GuardedUpdates
+import DecisionQuotient.MonotoneBoundaries

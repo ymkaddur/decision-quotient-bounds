@@ -1,0 +1,5 @@
+# M1 guarded and monotone interfaces — thematic mirror
+
+Origin: [guarded cut](https://github.com/ymkaddur/math-problems/tree/08c530005da4e00487a8d9afc320ff4a6d4a30a5/research/nexus/m1/guarded-updates-20261130), [monotone cut](https://github.com/ymkaddur/math-problems/tree/08c530005da4e00487a8d9afc320ff4a6d4a30a5/research/nexus/m1/monotone-boundaries-20261130), [coordination transfer](https://github.com/ymkaddur/math-problems/issues/1#issuecomment-7287371001).
+
+Central CI [46480303467](https://github.com/ymkaddur/math-problems/actions/runs/46480303467) and [46480527076](https://github.com/ymkaddur/math-problems/actions/runs/46480527076) green; twelve declarations including auxiliary lemmas and eight central exact JSON oracles. This mirror includes the two modules and four selected portable oracles, not the entire source corpus or full Mathlib build. The general theorems use declared guarded test spaces, exact producer information and antitone resource-order assumptions; no universal physical gain, no general circuit result or open parent solution. Prior M1 and M2/M3/B contributions remain separate. Draft only; no merge.

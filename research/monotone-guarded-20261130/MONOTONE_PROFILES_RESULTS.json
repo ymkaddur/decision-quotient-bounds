@@ -1,0 +1,76 @@
+{
+  "scope": "Exact universal robust continuation comparison for finite deterministic causal policy families with antitone continuation values over declared boundary resource order; exhaustive and random algebraic controls. Signed sequential prefix-credit monoid, not concurrent scheduling or native I/O.",
+  "tests": 127008,
+  "separators": 49099,
+  "strictReduction": 31005,
+  "posetTests": 400,
+  "posetSeparators": 377,
+  "strict": 19,
+  "evalChecks": 8000,
+  "witness": {
+    "F": [
+      [
+        3,
+        3,
+        1,
+        0,
+        6,
+        4,
+        1,
+        7
+      ],
+      [
+        1,
+        1,
+        7,
+        7,
+        2,
+        null,
+        1,
+        5
+      ],
+      [
+        1,
+        3,
+        0,
+        null,
+        0,
+        4,
+        0,
+        7
+      ]
+    ],
+    "G": [
+      [
+        6,
+        7,
+        0,
+        null,
+        0,
+        7,
+        2,
+        null
+      ]
+    ]
+  },
+  "explicit": {
+    "low": [
+      5,
+      null
+    ],
+    "redundant": [
+      5,
+      4
+    ],
+    "nonmonotoneContinuation": [
+      0,
+      10
+    ],
+    "values": [
+      5,
+      14
+    ]
+  },
+  "peakChecks": 2500,
+  "netFalse": 387
+}
