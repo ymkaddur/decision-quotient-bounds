@@ -1,0 +1,27 @@
+{
+  "module": "DecisionQuotient.CausalCover",
+  "sha256": "0672da475754d051492e66604840f55a0d50108ae781ecca5c8cc3ced49de73b",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": {
+    "choose_eq_min": [
+      "Quot.sound",
+      "propext"
+    ],
+    "lower_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "attainable": [
+      "Quot.sound",
+      "propext"
+    ],
+    "composed_lower_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "compose_confirmed_budget": []
+  },
+  "source_import": "Std",
+  "olean_sha256": "ae1d4c7608b30e4e8465bc7926e1b8e9f6fffd1a06807ff484426420d000b6a3"
+}
