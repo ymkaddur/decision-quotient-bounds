@@ -1,0 +1,2492 @@
+{
+  "scope": "Finite deterministic immutable worlds, paid page/restore/compute/native actions with exact output, explicit one resident page, checkpoint and K labels, per-stage deadlines, expected and minimax on same nondominated per-world vectors. Prices/time synthetic. Public side info per stage expires. Recompute only paid parent functions. Independent mode enumerates unpruned local trees without global memo, validates full frontier. No real H2D/latency.",
+  "cases": 45,
+  "globalLeaves": 57885,
+  "strictRisk": 1,
+  "deadlineChanges": 9,
+  "strictEarly": 2,
+  "examples": [
+    {
+      "name": "deadline_tradeoff",
+      "model": {
+        "N": 4,
+        "P": 2,
+        "T": 2,
+        "W": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "S": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "src": [
+          [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        ],
+        "cap": 1,
+        "K": 1,
+        "ck": false,
+        "restore": [
+          2,
+          2
+        ],
+        "write": [
+          1,
+          1
+        ],
+        "evict": [
+          0,
+          0
+        ],
+        "scratch": 2,
+        "deadline": [
+          1,
+          1
+        ],
+        "mass": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "compute": [],
+        "native": -1
+      },
+      "results": {
+        "all": {
+          "feasible": true,
+          "expectedCost": 24,
+          "mean": 6,
+          "minimax": 6,
+          "expectedVector": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "minimaxVector": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "expectedWorst": 6,
+          "minimaxMean": 6,
+          "frontier": [
+            [
+              6,
+              6,
+              6,
+              6
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "configs": 2,
+          "localNodes": 6,
+          "localTrees": 4,
+          "globalCandidates": 2,
+          "pruned": 0
+        },
+        "earliest": {
+          "feasible": true,
+          "expectedCost": 24,
+          "mean": 6,
+          "minimax": 6,
+          "expectedVector": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "minimaxVector": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "expectedWorst": 6,
+          "minimaxMean": 6,
+          "frontier": [
+            [
+              6,
+              6,
+              6,
+              6
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "configs": 2,
+          "localNodes": 6,
+          "localTrees": 4,
+          "globalCandidates": 2,
+          "pruned": 0
+        },
+        "forget": {
+          "feasible": true,
+          "expectedCost": 24,
+          "mean": 6,
+          "minimax": 6,
+          "expectedVector": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "minimaxVector": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "expectedWorst": 6,
+          "minimaxMean": 6,
+          "frontier": [
+            [
+              6,
+              6,
+              6,
+              6
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 6,
+              "latency": [
+                0,
+                1
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "configs": 2,
+          "localNodes": 6,
+          "localTrees": 4,
+          "globalCandidates": 2,
+          "pruned": 0
+        },
+        "independent": {
+          "feasible": true,
+          "globalCandidates": 2,
+          "localTrees": 4
+        }
+      }
+    },
+    {
+      "name": "voluntary_and_expiry",
+      "model": {
+        "N": 4,
+        "P": 2,
+        "T": 2,
+        "W": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "S": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "src": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            null
+          ]
+        ],
+        "cap": 1,
+        "K": 1,
+        "ck": false,
+        "restore": [
+          2,
+          2
+        ],
+        "write": [
+          1,
+          1
+        ],
+        "evict": [
+          0,
+          0
+        ],
+        "scratch": 2,
+        "deadline": [
+          2,
+          2
+        ],
+        "mass": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "compute": [],
+        "native": -1
+      },
+      "results": {
+        "all": {
+          "feasible": true,
+          "expectedCost": 4,
+          "mean": 1,
+          "minimax": 1,
+          "expectedVector": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "minimaxVector": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "expectedWorst": 1,
+          "minimaxMean": 1,
+          "frontier": [
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "configs": 82,
+          "localNodes": 296,
+          "localTrees": 453,
+          "globalCandidates": 98,
+          "pruned": 82
+        },
+        "earliest": {
+          "feasible": false,
+          "localNodes": 4,
+          "localTrees": 1,
+          "globalCandidates": 0
+        },
+        "forget": {
+          "feasible": false,
+          "localNodes": 12,
+          "localTrees": 15,
+          "globalCandidates": 0
+        },
+        "independent": {
+          "feasible": true,
+          "globalCandidates": 254,
+          "localTrees": 929
+        }
+      }
+    },
+    {
+      "name": "checkpoint_and_metadata",
+      "model": {
+        "N": 4,
+        "P": 1,
+        "T": 2,
+        "W": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "S": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "src": [
+          [
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            null
+          ]
+        ],
+        "cap": 0,
+        "K": 1,
+        "ck": true,
+        "restore": [
+          2,
+          2
+        ],
+        "write": [
+          1,
+          1
+        ],
+        "evict": [
+          0,
+          0
+        ],
+        "scratch": 1,
+        "deadline": [
+          2,
+          2
+        ],
+        "mass": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "compute": [],
+        "native": -1
+      },
+      "results": {
+        "all": {
+          "feasible": true,
+          "expectedCost": 13,
+          "mean": 3.25,
+          "minimax": 4,
+          "expectedVector": [
+            1,
+            4,
+            4,
+            4
+          ],
+          "minimaxVector": [
+            1,
+            4,
+            4,
+            4
+          ],
+          "expectedWorst": 4,
+          "minimaxMean": 3.25,
+          "frontier": [
+            [
+              1,
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              1,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              1,
+              4
+            ],
+            [
+              4,
+              4,
+              4,
+              1
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 1,
+              "recompute": 0,
+              "writes": 1,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                2,
+                2
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 1,
+              "recompute": 0,
+              "writes": 1,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                2,
+                2
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 1,
+              "recompute": 0,
+              "writes": 1,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                2,
+                2
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 1,
+              "latency": [
+                1,
+                0
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 1,
+              "recompute": 0,
+              "writes": 1,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                2,
+                2
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 1,
+              "recompute": 0,
+              "writes": 1,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                2,
+                2
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 0,
+              "restore": 1,
+              "recompute": 0,
+              "writes": 1,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                2,
+                2
+              ],
+              "peakScratch": 1
+            }
+          ],
+          "configs": 17,
+          "localNodes": 63,
+          "localTrees": 72,
+          "globalCandidates": 10,
+          "pruned": 1
+        },
+        "earliest": {
+          "feasible": false,
+          "localNodes": 2,
+          "localTrees": 1,
+          "globalCandidates": 0
+        },
+        "no_checkpoint": {
+          "feasible": false,
+          "localNodes": 6,
+          "localTrees": 6,
+          "globalCandidates": 0
+        },
+        "independent": {
+          "feasible": true,
+          "globalCandidates": 10,
+          "localTrees": 72
+        }
+      }
+    },
+    {
+      "name": "compute_or_native",
+      "model": {
+        "N": 4,
+        "P": 4,
+        "T": 2,
+        "W": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            3
+          ]
+        ],
+        "F": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        "S": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "src": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        "cap": 1,
+        "K": 1,
+        "ck": false,
+        "restore": [
+          2,
+          2
+        ],
+        "write": [
+          1,
+          1
+        ],
+        "evict": [
+          0,
+          0
+        ],
+        "scratch": 3,
+        "deadline": [
+          3,
+          2
+        ],
+        "mass": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "compute": [
+          {
+            "p": 2,
+            "parents": [
+              0,
+              1
+            ],
+            "c": 0,
+            "l": 1
+          }
+        ],
+        "native": 3
+      },
+      "results": {
+        "all": {
+          "feasible": true,
+          "expectedCost": 8,
+          "mean": 2,
+          "minimax": 2,
+          "expectedVector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "minimaxVector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "expectedWorst": 2,
+          "minimaxMean": 2,
+          "frontier": [
+            [
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "configs": 626,
+          "localNodes": 3794,
+          "localTrees": 9040,
+          "globalCandidates": 2279,
+          "pruned": 3095
+        },
+        "earliest": {
+          "feasible": true,
+          "expectedCost": 10,
+          "mean": 2.5,
+          "minimax": 3,
+          "expectedVector": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "minimaxVector": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "expectedWorst": 3,
+          "minimaxMean": 2.5,
+          "frontier": [
+            [
+              3,
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              3,
+              2,
+              2
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 3,
+              "latency": [
+                1,
+                2
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 3,
+              "latency": [
+                1,
+                2
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 3,
+              "latency": [
+                1,
+                2
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 3,
+              "latency": [
+                1,
+                2
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "configs": 84,
+          "localNodes": 899,
+          "localTrees": 1164,
+          "globalCandidates": 177,
+          "pruned": 164
+        },
+        "forget": {
+          "feasible": true,
+          "expectedCost": 18,
+          "mean": 4.5,
+          "minimax": 5,
+          "expectedVector": [
+            4,
+            4,
+            5,
+            5
+          ],
+          "minimaxVector": [
+            4,
+            4,
+            5,
+            5
+          ],
+          "expectedWorst": 5,
+          "minimaxMean": 4.5,
+          "frontier": [
+            [
+              4,
+              4,
+              5,
+              5
+            ],
+            [
+              4,
+              5,
+              4,
+              5
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 1,
+              "native": 1,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                1,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 1,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                1,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 2,
+              "native": 1,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 5,
+              "latency": [
+                2,
+                1
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 1,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 5,
+              "latency": [
+                2,
+                1
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 1,
+              "native": 1,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                1,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 1,
+              "native": 1,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 4,
+              "latency": [
+                1,
+                1
+              ],
+              "peakScratch": 1
+            },
+            {
+              "reads": 2,
+              "native": 1,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 5,
+              "latency": [
+                2,
+                1
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 1,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 5,
+              "latency": [
+                2,
+                1
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "configs": 2,
+          "localNodes": 63,
+          "localTrees": 139,
+          "globalCandidates": 3,
+          "pruned": 79
+        }
+      }
+    },
+    {
+      "name": "recompute_versus_restore",
+      "model": {
+        "N": 4,
+        "P": 4,
+        "T": 2,
+        "W": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            3
+          ]
+        ],
+        "F": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "S": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "src": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            null
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            null,
+            [
+              5,
+              1
+            ]
+          ]
+        ],
+        "cap": 1,
+        "K": 1,
+        "ck": true,
+        "restore": [
+          2,
+          2
+        ],
+        "write": [
+          1,
+          1
+        ],
+        "evict": [
+          0,
+          0
+        ],
+        "scratch": 3,
+        "deadline": [
+          4,
+          3
+        ],
+        "mass": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "compute": [
+          {
+            "p": 2,
+            "parents": [
+              0,
+              1
+            ],
+            "c": 1,
+            "l": 1
+          }
+        ],
+        "native": 3
+      },
+      "results": {
+        "all": {
+          "feasible": true,
+          "expectedCost": 8,
+          "mean": 2,
+          "minimax": 2,
+          "expectedVector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "minimaxVector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "expectedWorst": 2,
+          "minimaxMean": 2,
+          "frontier": [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              3,
+              2,
+              1
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "configs": 65537,
+          "localNodes": 291169,
+          "localTrees": 559795,
+          "globalCandidates": 184704,
+          "pruned": 139033
+        },
+        "earliest": {
+          "feasible": true,
+          "expectedCost": 8,
+          "mean": 2,
+          "minimax": 2,
+          "expectedVector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "minimaxVector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "expectedWorst": 2,
+          "minimaxMean": 2,
+          "frontier": [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              3,
+              2,
+              1
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "configs": 53041,
+          "localNodes": 242289,
+          "localTrees": 356043,
+          "globalCandidates": 123934,
+          "pruned": 36951
+        },
+        "no_checkpoint": {
+          "feasible": true,
+          "expectedCost": 8,
+          "mean": 2,
+          "minimax": 2,
+          "expectedVector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "minimaxVector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "expectedWorst": 2,
+          "minimaxMean": 2,
+          "frontier": [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              3,
+              2,
+              1
+            ]
+          ],
+          "expectedReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "minimaxReplay": [
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            },
+            {
+              "reads": 2,
+              "native": 0,
+              "restore": 0,
+              "recompute": 0,
+              "writes": 0,
+              "evictions": 0,
+              "price": 2,
+              "latency": [
+                2,
+                0
+              ],
+              "peakScratch": 2
+            }
+          ],
+          "configs": 257,
+          "localNodes": 1323,
+          "localTrees": 2802,
+          "globalCandidates": 802,
+          "pruned": 702
+        }
+      }
+    }
+  ],
+  "tradeoff": {
+    "model": {
+      "N": 4,
+      "P": 3,
+      "T": 2,
+      "W": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "F": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "S": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "src": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      ],
+      "cap": 1,
+      "K": 1,
+      "ck": false,
+      "restore": [
+        2,
+        2
+      ],
+      "write": [
+        1,
+        1
+      ],
+      "evict": [
+        0,
+        0
+      ],
+      "scratch": 2,
+      "deadline": [
+        4,
+        4
+      ],
+      "mass": [
+        1,
+        1,
+        1,
+        9
+      ],
+      "compute": [],
+      "native": -1
+    },
+    "expectedCost": 15,
+    "mean": 1.25,
+    "expectedWorst": 3,
+    "minimax": 2,
+    "minimaxMean": 1.8333333333333333,
+    "expectedVector": [
+      3,
+      3,
+      0,
+      1
+    ],
+    "minimaxVector": [
+      2,
+      2,
+      0,
+      2
+    ],
+    "frontier": [
+      [
+        2,
+        2,
+        0,
+        2
+      ],
+      [
+        3,
+        3,
+        0,
+        1
+      ]
+    ]
+  },
+  "dominanceFalsifier": {
+    "prefixA": [
+      0,
+      10
+    ],
+    "prefixB": [
+      6,
+      6
+    ],
+    "suffix": [
+      10,
+      0
+    ],
+    "localWorstA": 10,
+    "localWorstB": 6,
+    "totalWorstA": 10,
+    "totalWorstB": 16
+  }
+}
