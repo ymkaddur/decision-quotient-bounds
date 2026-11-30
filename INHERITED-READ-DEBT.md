@@ -1,0 +1,17 @@
+# Read debt inherited from an earlier branch
+
+An abstaining decode step can take the same action as the serial reference and still pay more for reads. In two consecutive windows of a DeepSeek conversation, the second window abstained after a successful earlier proposal. It completed 569,344 extra bytes relative to the reference during that window. The output IDs, logits and KV states agreed at every position. This observation motivates the following sufficient reserve for a simpler reader. [Experimental exchange](https://github.com/ymkaddur/math-problems/issues/1#issuecomment-7288210641)
+
+## Weighted first touches
+
+Consider two fully associative LRU readers with the same capacity. Each object has a fixed positive integer size at most that capacity. Both readers admit every miss, acquire the whole object once, and evict from the least recent end until the resident objects fit. Each hit moves the object to the most recent end. Both receive the same future identity sequence. The initial resident objects and their recency order may differ.
+
+For a future reference to an object that was previously touched in the sequence, its status is determined by its size plus the sizes of the distinct objects touched since its last occurrence. A sum within capacity gives a hit. To see this, track the objects more recent than it. While it is resident, those objects are all present. Until the next occurrence, their total weight can only increase. The instant their weight together with the protected object exceeds capacity, the object leaves. This argument is the weighted LRU stack-distance criterion.
+
+For a first future reference, absence from the initial cache gives a miss. For an initially resident object the same proof starts with its more recent neighbors in the initial cache. Take the union of those neighbors and the distinct objects that occur in the future prefix before the reference. The object hits exactly when its size plus the total size of that union is within capacity.
+
+Consequently, only first touches can differ between readers. A positive debt for the first reader requires a missed identity which was initially resident in the reference. Charge its size once. Every prefix therefore has unilateral debt bounded by the total size initially resident in the reference. With an identity-dependent acquisition price, each charged identity contributes that price. This version covers separate page-aligned reads with fixed prices. Overlapping page acquisitions, conditional admission and buffer coalescence need an explicit identity-level cost model.
+
+At capacity two with unit sizes, the initial orders (0,1) and (1,0) have identical contents. The word (2,0) yields a one-byte difference. The portable oracle compares the stack witness against a direct implementation over 16,524 triples of initial states and future words. Run `python -B scripts/weighted_cache_credit.py`. Applied independently to 232 real per-layer route windows, reversing the initial recency order changed the logical acquisition cost in 97, with maximum difference 39,567,360 bytes. These 128 MiB regional replays price whole routed-expert triplets. The physical window used a separate, more detailed reader.
+
+This bound can be charged at the exit of the fixed-policy credit recurrence if a later action begins with an unresolved cache state. Carrying the actual state into the next node permits a tighter calculation. The proof above is analytic. The Lean module in this draft covers the finite-policy credit recurrence.
