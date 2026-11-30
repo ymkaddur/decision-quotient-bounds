@@ -1,0 +1,133 @@
+{
+  "scope": "Exact row-space lower bound under blind whole-block overwrite with new values supplied, initial exact linear readers and arbitrary one-block overwrite plus subsequent exact readers, no old receipt/acquisition. Disjoint groups and fixed reader menu. Finite alphabet controls; no learned model.",
+  "cases": 500,
+  "rows": 3172,
+  "strict": 203,
+  "finiteChecks": 117,
+  "signatures": 8665,
+  "witness": {
+    "R": [
+      [
+        2,
+        -3,
+        -4,
+        3,
+        3
+      ],
+      [
+        -2,
+        -2,
+        -2,
+        1,
+        2
+      ],
+      [
+        4,
+        3,
+        3,
+        -3,
+        -2
+      ],
+      [
+        -3,
+        -3,
+        -3,
+        -4,
+        1
+      ]
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "mutable": [
+      [
+        2,
+        4
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "rankBefore": 4,
+    "rankAfter": 5
+  },
+  "fixed": [
+    {
+      "n": 2,
+      "k": 1,
+      "worlds": 2,
+      "bits": 1
+    },
+    {
+      "n": 3,
+      "k": 1,
+      "worlds": 3,
+      "bits": 2
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "worlds": 6,
+      "bits": 3
+    },
+    {
+      "n": 5,
+      "k": 2,
+      "worlds": 10,
+      "bits": 4
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "worlds": 20,
+      "bits": 5
+    },
+    {
+      "n": 7,
+      "k": 3,
+      "worlds": 35,
+      "bits": 6
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "worlds": 70,
+      "bits": 7
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "worlds": 126,
+      "bits": 7
+    },
+    {
+      "n": 10,
+      "k": 5,
+      "worlds": 252,
+      "bits": 8
+    },
+    {
+      "n": 11,
+      "k": 5,
+      "worlds": 462,
+      "bits": 9
+    },
+    {
+      "n": 12,
+      "k": 6,
+      "worlds": 924,
+      "bits": 10
+    }
+  ]
+}
